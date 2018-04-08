@@ -1,7 +1,7 @@
 * * ## Modulo 1.1: Gestión de Ingreso, Contraseña y Autoregistro.   
 *** 
-### Caso de Uso: 
-### Código:
+### Caso de Uso: Autoregistrar usuario en el sistema
+### Código: CU_M1_01
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
