@@ -1,0 +1,46 @@
+## Documento ERS
+***
+* Introducción:
+   + [Propósito]
+   + [Ámbito del Sistema]
+   + [Definiciones, acrónimos y abreviaturas]
+   + [Referencias]
+   + [Visión general del documento]
+
+* Descripción general:
+   + [Perspectiva del producto]
+   + [Funciones del producto]
+   + [Características de los usuarios]
+   + [Suposiciones y Dependencias]
+
+
+* Requerimientos:
+   + [Especificación de estándar para la identificación de requerimientos] 
+   + [Requerimientos Funcionales]
+   + [Requerimientos no funcionales]
+
+
+* Anexos:
+   + [Casos de Uso]
+   + [Diagramas de Casos de Uso]
+   + [Diagramas de Secuencia]
+   + [Modelo Entidad-Relación]
+   + [Diagrama de Clases - Entrega 2]
+   + [Diagrama de Clases - Entrega 3]
+
+## Documento DAS
+
+* Introduccion:
+   + [Proposito]
+   + [Alcance]
+   + [Usuarios interesados]
+
+* [Referencias]
+ 
+* Framework conceptual:
+   + [Descripcion de la arquitectura]
+   + [Usos de las descripciones de la arquitectura]
+
+* Anexos:
+   + [Diagrama de Modelo]
+   + [Diagrama de Despliegue]
