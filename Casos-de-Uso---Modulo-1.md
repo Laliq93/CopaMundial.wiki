@@ -5,24 +5,28 @@
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
-* > 1.1.1. 
+* > 1.1.1. nombre de usuario no utilizado.
+* > 1.1.2. formato correcto para el email.
+* > 1.1.3. formato correcto para la contraseña.
+
 
 **1.2. Condición final de éxito:**  
-> 
+>  El usuario se registró en el sistema.
  
 **1.3. Condición final de fallo:**  
-> 
+> El usuario no pudo registrarse en el sistema.
   
 **1.4. Actor primario:**  
 > Usuario del Sistema
 
 **1.5. Disparador:**  
-> 
+> Presionar botón registrarse.
 
 #### 2. Escenario principal de éxito
-* >2.1. 
-* >2.2. 
-* >2.3.  
+* >2.1. El usuario presiona botón registrase.
+* >2.2. El sistema muestra la ventana que contiene el formulario de registro.
+* >2.3.  El usuario ingresa sus datos tales como: nombre de usuario, nombre, apellido, email, contraseña y adjunta su foto. Luego presiona botón registrar.
+* >2.4.  El sistema valida que la información introducida cumpla con el formato pertinente.
 * >El CU termina.
 #### 3. Extensiones 
 #### 4. Sub-variaciones
