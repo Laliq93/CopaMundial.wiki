@@ -21,7 +21,7 @@
 
 
 * Anexos:
-   + [Casos de Uso]
+   + [Casos de Uso](https://github.com/Laliq93/Desarrollo2018/wiki/Casos-de-Uso)
    + [Diagramas de Casos de Uso]
    + [Diagramas de Secuencia]
    + [Modelo Entidad-Relación]
