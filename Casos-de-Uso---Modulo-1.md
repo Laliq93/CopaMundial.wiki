@@ -5,7 +5,7 @@
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
-> 
+* > 1.1.1. 
 
 **1.2. Condición final de éxito:**  
 > 
