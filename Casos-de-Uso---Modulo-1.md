@@ -71,32 +71,103 @@
 #### 5. Planificación 
 ***
 
-### Caso de Uso:
-### Código:
+### Caso de Uso: Recuperar Contraseña
+### Código:CU_M1_03
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
-* > 1.1.1. 
-* > 1.1.2. 
+> Usuario registrado en el sistema.
 
 **1.2. Condición final de éxito:**  
->
+> Usuario recupera la contraseña y la cambia.
  
 **1.3. Condición final de fallo:**  
-> 
+> Usuario no recupera la contraseña.
   
 **1.4. Actor primario:**  
-> 
+> Usuario del sistema.
 
 **1.5. Disparador:**  
-> 
+> Presionar el enlace Olvidó la contraseña.
 
 #### 2. Escenario principal de éxito
-* > 2.1. 
-* > 2.2. 
-* > 2.3.
+* > 2.1. El usuario presiona el enlace Olvidó la contraseña. 
+* > 2.2. El sistema muestra la ventana de recuperación de contraseña
+* > 2.3. El usuario introduce el e-mail con el cual manda el correo de recuperación y presiona la opción Aceptar.
+* > 2.4. El sistema valida que la información introducida tenga el formato correcto.
+* > 2.5. El sistema revisa que el correo esta registrado  y envía el correo para recuperar la contraseña.
+* > 2.6. El usuario presiona en el correo el enlace Recuperar Contraseña.
+* > 2.7. El sistema muestra la ventana de restauración de contraseña. 
+* > 2.8. El usuario coloca la nueva contraseña y presiona aceptar.
+* > 2.9. El sistema guarda la nueva contraseña. 
 * >El CU termina. 
 #### 3. Extensiones 
+* > 2.3.1 El usuario presionó botón "Cancelar". El caso de uso termina.
+* > 2.4.1. La sintaxis es incorrecta. Se muestra mensaje de error y regresa al paso 2.4
+* > 2.4.1.1 Se muestra mensaje de error y regresa al paso 2.3
+* > 2.5.1 El correo ingresado no existe.
+* > 2.5.1.1 Se muestra mensaje de error y regresa al paso 2.4.
+* > 2.8.1 El usuario presionó botón "Cancelar". El caso de uso termina.
+#### 4. Sub-variaciones
+#### 5. Planificación 
+***
+### Caso de Uso: Modificar Contraseña.
+### Código: CU_M1_04
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+* > 1.1.1. Usuario registrado en el sistema.
+
+**1.2. Condición final de éxito:**  
+> El usuario modificó sus contraseña en el sistema.
+ 
+**1.3. Condición final de fallo:**  
+> El usuario no pudo modificar sus contraseña en el sistema.
+  
+**1.4. Actor primario:**  
+> Usuario del sistema
+
+**1.5. Disparador:**  
+> Presionar botón "Modificar Contraseña".
+
+#### 2. Escenario principal de éxito
+* > 2.1. El usuario presiona botón "Modificar Contraseña".
+* > 2.2. 
+* > 2.3. 
+* > 2.4. 
+* >El CU termina.
+#### 3. Extensiones 
+* > 2.3. El usuario presionó botón "Atrás". El caso de uso termina.
+#### 4. Sub-variaciones
+#### 5. Planificación 
+***
+### Caso de Uso: Inactivar Usuario.
+### Código: CU_M1_05
+#### 1. Información Característica 
+
+**1.1. Pre-condiciones:**  
+* > 1.1.1. Usuario registrado en el sistema.
+
+**1.2. Condición final de éxito:**  
+> El usuario inactivó su cuenta del sistema.
+ 
+**1.3. Condición final de fallo:**  
+> El usuario no pudo inactivarse del sistema.
+  
+**1.4. Actor primario:**  
+> Usuario del sistema
+
+**1.5. Disparador:**  
+> Presionar botón "Inactivar Cuenta".
+
+#### 2. Escenario principal de éxito
+* > 2.1. El usuario presiona botón "Inactivar Cuenta".
+* > 2.2. 
+* > 2.3. 
+* > 2.4. 
+* >El CU termina.
+#### 3. Extensiones 
+* > 2.3. El usuario presionó botón "Atrás". El caso de uso termina.
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
