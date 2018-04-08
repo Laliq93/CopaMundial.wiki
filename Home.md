@@ -1,1 +1,25 @@
-Welcome to the Desarrollo2018 wiki!
+***
+# PROYECTO COPAMUNDIAL
+***
+## 2da Entrega
+
+|Grupo|Integrantes|Modulo asignado|
+|------|----------|-------------------------|
+|1|Laura Quiñones, Sabina Quiroga, Oswaldo Bracho|1|
+|2|Gabriel Tovar, Edward de Nobrega, Marco Infanti|2|
+|3|Jorge Pinto, Sasha Stella, Luis Machado|3|
+|4|Marvian Montoya, Luis Valladares, Ismael Teixeira|4|
+|5|Fernando Obregon, Gustavo Mendez, Camilo Perez|5|
+|6|Giselle Mingue, Minerva Morales|6|
+|7|Fernando del Rio, Alejandro Canva, Miguel Medina|7|
+|8|Carhil Fuentes, Francisco Azevedo|8|
+|9|Jose Angel Calcaño, Maria Alejandra Arriaga, Yonder Rosales|9|
+|10|Felix Morales, Javier Hernandez, Wilmer Perez|10|
+
+## 3era Entrega
+
+|Grupo|Nombre|Modulo asignado|
+|-----|-------|------------------------|
+
+
+
