@@ -25,10 +25,13 @@
 #### 2. Escenario principal de éxito
 * >2.1. El usuario presiona botón registrase.
 * >2.2. El sistema muestra la ventana que contiene el formulario de registro.
-* >2.3.  El usuario ingresa sus datos tales como: nombre de usuario, nombre, apellido, email, contraseña y adjunta su foto. Luego presiona botón registrar.
+* >2.3.  El usuario ingresa sus datos tales como: nombre de usuario, nombre, apellido, correo, contraseña y adjunta su foto. Luego presiona botón registrar.
 * >2.4.  El sistema valida que la información introducida cumpla con el formato pertinente.
 * >El CU termina.
 #### 3. Extensiones 
+* >2.3.  El usuario presionó botón cancelar. El caso de uso termina.
+* >2.4.  El formato de contraseña y/o correo es incorrecta.
+* >2.4.1 Se muestra mensaje de error y se retorna al paso 2.3.
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
