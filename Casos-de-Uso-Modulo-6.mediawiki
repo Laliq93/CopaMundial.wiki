@@ -12,7 +12,6 @@
 * Registro de cuidades.
 * Registro de estadios.
 * Registro de equipos.
-* Registro de jugadores.
 |-
 | style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
 | Se crea un nuevo partido.
@@ -38,5 +37,5 @@
 | colspan="2" | 
 * El usuario presionó botón "Cancelar". El caso de uso termina.
 * El formato de fecha no es valido.
-* Los datos necesarios para la creación del partido no existen: equipos, jugadores, ciudades o estadios.
+* Los datos necesarios para la creación del partido no existen: equipos, ciudades o estadios.
 |}
