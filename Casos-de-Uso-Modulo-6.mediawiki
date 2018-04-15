@@ -28,7 +28,7 @@
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
 |-
-| colspan="2" | *
+| colspan="2" | 
 * El usuario introduce los datos del partido: equipos, fecha, ciudad, estadio y alineación/jugadores.
 * El sistema registra el partido.
 * El usuario pulsa el botón "Aceptar".
