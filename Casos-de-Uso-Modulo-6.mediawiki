@@ -166,11 +166,53 @@
 * Los datos necesarios para la creación de alineación no existen.
 |}
 
-==='''CU_M6_05: Eliminar Partido'''===
+==='''CU_M6_05: Mostrar Partido y Alineación'''===
 
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
 ! CU_M6_05
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+|-
+| colspan="2" | 
+* Usuario registrado.
+* Partido creado.
+* Alineación creada.
+* Alineación agregada.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| Se muestra el partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| No se muestra el partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| Usuario.
+|-
+| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| Presionar botón "Partidos".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+|-
+| colspan="2" | 
+* El usuario presiona el botón "Partidos".
+* El sistema muestra los partidos.
+* El usuario selecciona el partido.
+* El sistema muestra los detalles del partido.
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+|-
+| colspan="2" | 
+* El usuario no consulta los partidos. El caso de uso termina.
+* No hay partidos disponibles.
+|}
+
+
+==='''CU_M6_06: Eliminar Partido'''===
+
+{| class="wikitable"
+! style="text-align: center; font-weight: bold;" | Caso de Uso
+! CU_M6_06
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
 |-
@@ -202,11 +244,11 @@
 * El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
-==='''CU_M6_06: Eliminar Alineacion'''===
+==='''CU_M6_07: Eliminar Alineacion'''===
 
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
-! CU_M6_06
+! CU_M6_07
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
 |-
@@ -238,11 +280,11 @@
 * El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
-==='''CU_M6_07: Agregar Alineación'''===
+==='''CU_M6_08: Agregar Alineación'''===
 
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
-! CU_M6_07
+! CU_M6_08
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
 |-
