@@ -28,14 +28,17 @@
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario introduce los datos del partido: equipos, fecha, ciudad y estadio
-* El sistema registra el partido.
+* El usuario presiona el botón "Crear Partido".
+* El sistema muestra el formulario.
+* El usuario introduce los datos del partido: equipos, fecha, ciudad y estadio.
+* El sistema capta la los datos del partido.
 * El usuario pulsa el botón "Aceptar".
+* El sistema registra el partido.
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
 |-
 | colspan="2" | 
-* El usuario presionó botón "Cancelar". El caso de uso termina.
+* El usuario presionó el botón "Cancelar". El caso de uso termina.
 * El formato de fecha no es valido.
 * Los datos necesarios para la creación del partido no existen: equipos, ciudades o estadios.
 |}
@@ -67,9 +70,12 @@
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario introduce los jugadores de la alineacion.
-* El sistema registra la alineacion.
+* El usuario presiona el botón "Crear Alineación".
+* El sistema muestra el formulario. 
+* El usuario selecciona los jugadores de la alineación.
+* El sistema capta los jugadores.
 * El usuario pulsa el botón "Aceptar".
+* El sistema crea la alineación.
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
 |-
@@ -104,9 +110,12 @@
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
+* El usuario selecciona el partido y presiona el botón "Actualizar Partido".
+* El sistema muestra el formulario.
 * El usuario introduce los nuevos datos del partido: equipos, fecha, ciudad y estadio.
-* El sistema actualiza el partido.
+* El sistema capta los datos del partido.
 * El usuario pulsa el botón "Aceptar".
+* El sistema actualiza el partido.
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
 |-
@@ -116,7 +125,7 @@
 * Los datos necesarios para la creación del partido no existen: equipos, ciudades o estadios.
 |}
 
-==='''CU_M6_02: Actualizar Alineación'''===
+==='''CU_M6_04: Actualizar Alineación'''===
 
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
@@ -143,7 +152,9 @@
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario introduce los nuevos jugadores de la alineacion.
+* El usuario selecciona la alineación y presiona el botón "Actualizar Alineación".
+* El sistema muestra el formulario.
+* El usuario selecciona los nuevos jugadores de la alineación.
 * El sistema registra la nueva alineación.
 * El usuario pulsa el botón "Aceptar".
 |-
@@ -152,4 +163,76 @@
 | colspan="2" | 
 * El usuario presionó botón "Cancelar". El caso de uso termina.
 * Los datos necesarios para la creación de alineación no existen.
+|}
+
+==='''CU_M6_05: Eliminar Partido'''===
+
+{| class="wikitable"
+! style="text-align: center; font-weight: bold;" | Caso de Uso
+! CU_M6_05
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+|-
+| colspan="2" | 
+* Partido creado previamente.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| Se elimina un partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| No se elimina el partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| Usuario.
+|-
+| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| Presionar botón "Eliminar Partido".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+|-
+| colspan="2" | 
+* El usuario selecciona el partido a eliminar.
+* El sistema busca el partido.
+* El usuario presiona el botón "Aceptar".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+|-
+| colspan="2" | 
+* El usuario presionó botón "Cancelar". El caso de uso termina.
+|}
+
+==='''CU_M6_06: Eliminar Alineacion'''===
+
+{| class="wikitable"
+! style="text-align: center; font-weight: bold;" | Caso de Uso
+! CU_M6_06
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+|-
+| colspan="2" | 
+* Alineación creada previamente.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| Se elimina la alineación.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| No se elimina la alineación.
+|-
+| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| Usuario.
+|-
+| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| Presionar botón "Eliminar Alineación".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+|-
+| colspan="2" | 
+* El usuario selecciona la alineación a eliminar.
+* El sistema busca la alineación.
+* El usuario presiona el botón "Aceptar".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+|-
+| colspan="2" | 
+* El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
