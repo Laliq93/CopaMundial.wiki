@@ -237,3 +237,46 @@
 | colspan="2" | 
 * El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
+
+==='''CU_M6_07: Agregar alineacion'''===
+
+{| class="wikitable"
+! style="text-align: center; font-weight: bold;" | Caso de Uso
+! CU_M6_07
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+|-
+| colspan="2" | 
+* Registro de partido.
+* Registro de alineación.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| Se agrega la alineación al partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| No se agrega la alineación.
+|-
+| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| Usuario.
+|-
+| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| Presionar botón "Agregar Alineación".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+|-
+| colspan="2" | 
+* El usuario selecciona el partido.
+* El sistema muestra el formulario.
+* El usuario selecciona la alinearon de la lista.
+* El sistema capta la alineación.
+* El usuario pulsa el botón "Agregar Alineación".
+* El sistema agrega la alineación al equipo.
+* El usuario presiona el botón "Aceptar".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+|-
+| colspan="2" | 
+* El usuario presionó el botón "Cancelar". El caso de uso termina.
+* El formato de fecha no es valido.
+* Los datos necesarios para la creación del partido no existen: equipos, ciudades o estadios.
+|}
