@@ -9,9 +9,8 @@
 | colspan="2" style="text-align: center; font-weight: bold;" |''' 1. Precondiciones''' 
 |-
 | colspan="2" | 
-* 1.1.1 Registro de cuidades.
-* 1.1.2 Registro de estadios.
-* 1.1.3 Registro de equipos.
+* 1.1.1 Registro de estadios.
+* 1.1.2 Registro de equipos.
 |-
 | style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
 | Se crea un partido.
