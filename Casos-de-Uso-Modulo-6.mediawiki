@@ -1,0 +1,42 @@
+=='''Modulo 1.6: Gestión de Partidos y Alineación.'''==
+
+==='''CU_M6_01: Nuevo Partido'''===
+
+{| class="wikitable"
+! style="text-align: center; font-weight: bold;" | Caso de Uso
+! CU_M6_01
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+|-
+| colspan="2" | 
+* Registro de cuidades.
+* Registro de estadios.
+* Registro de equipos.
+* Registro de jugadores.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| Se crea un nuevo partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| No se crea el nuevo partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| Usuario.
+|-
+| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| Presionar botón "Crear Partido".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+|-
+| colspan="2" | *
+* El usuario introduce los datos del partido: equipos, fecha, ciudad, estadio y alineación/jugadores.
+* El sistema registra el partido.
+* El usuario pulsa el botón "Aceptar".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+|-
+| colspan="2" | 
+* El usuario presionó botón "Cancelar". El caso de uso termina.
+* El formato de fecha no es valido.
+* Los datos necesarios para la creación del partido no existen: equipos, jugadores, ciudades o estadios.
+|}
