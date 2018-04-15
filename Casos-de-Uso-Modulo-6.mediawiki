@@ -1,6 +1,6 @@
 =='''Modulo 1.6: Gestión de Partidos y Alineación.'''==
 
-==='''CU_M6_01: Nuevo Partido'''===
+==='''CU_M6_01: Crear Partido'''===
 
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
@@ -14,10 +14,10 @@
 * Registro de equipos.
 |-
 | style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
-| Se crea un nuevo partido.
+| Se crea un partido.
 |-
 | style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
-| No se crea el nuevo partido.
+| No se crea el partido.
 |-
 | style="text-align: center; font-weight: bold;" | '''Actor Primario'''
 | Usuario.
@@ -28,7 +28,7 @@
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario introduce los datos del partido: equipos, fecha, ciudad, estadio y alineación/jugadores.
+* El usuario introduce los datos del partido: equipos, fecha, ciudad y estadio
 * El sistema registra el partido.
 * El usuario pulsa el botón "Aceptar".
 |-
@@ -38,4 +38,80 @@
 * El usuario presionó botón "Cancelar". El caso de uso termina.
 * El formato de fecha no es valido.
 * Los datos necesarios para la creación del partido no existen: equipos, ciudades o estadios.
+|}
+
+==='''CU_M6_02: Crear Alineación'''===
+
+{| class="wikitable"
+! style="text-align: center; font-weight: bold;" | Caso de Uso
+! CU_M6_02
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+|-
+| colspan="2" | 
+* Partido creado previamente.
+* Registro de jugadores.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| Se crea la alineación.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| No se crea la alineacion.
+|-
+| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| Usuario.
+|-
+| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| Presionar botón "Crear Alineacion".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+|-
+| colspan="2" | 
+* El usuario introduce los jugadores de la alineacion.
+* El sistema registra la alineacion.
+* El usuario pulsa el botón "Aceptar".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+|-
+| colspan="2" | 
+* El usuario presionó botón "Cancelar". El caso de uso termina.
+* Los datos necesarios para la creación alineación no existen.
+|}
+
+==='''CU_M6_03: Actualizar Partido'''===
+
+{| class="wikitable"
+! style="text-align: center; font-weight: bold;" | Caso de Uso
+! CU_M6_03
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+|-
+| colspan="2" | 
+* Partido creado previamente.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| Se actualiza un partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| No se actualiza el partido.
+|-
+| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| Usuario.
+|-
+| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| Presionar botón "Actualizar Partido".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+|-
+| colspan="2" | 
+* El usuario introduce los nuevos datos del partido: equipos, fecha, ciudad y estadio.
+* El sistema actualiza el partido.
+* El usuario pulsa el botón "Aceptar".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+|-
+| colspan="2" | 
+* El usuario presionó botón "Cancelar". El caso de uso termina.
+* El formato de fecha no es valido.
+* Los datos necesarios para la actualizacion del partido no existen: equipos, ciudades o estadios.
 |}
