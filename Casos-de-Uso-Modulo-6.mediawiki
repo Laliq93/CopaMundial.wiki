@@ -238,7 +238,7 @@
 * El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
-==='''CU_M6_07: Agregar alineacion'''===
+==='''CU_M6_07: Agregar Alineación'''===
 
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
@@ -267,9 +267,9 @@
 | colspan="2" | 
 * El usuario selecciona el partido.
 * El sistema muestra el formulario.
-* El usuario selecciona la alinearon de la lista.
-* El sistema capta la alineación.
 * El usuario pulsa el botón "Agregar Alineación".
+* El sistema muestra las alineaciones.
+* El usuario selecciona la alinearon de la lista.
 * El sistema agrega la alineación al equipo.
 * El usuario presiona el botón "Aceptar".
 |-
@@ -277,6 +277,4 @@
 |-
 | colspan="2" | 
 * El usuario presionó el botón "Cancelar". El caso de uso termina.
-* El formato de fecha no es valido.
-* Los datos necesarios para la creación del partido no existen: equipos, ciudades o estadios.
 |}
