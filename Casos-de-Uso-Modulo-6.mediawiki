@@ -52,8 +52,8 @@
 | colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
 |-
 | colspan="2" | 
-* Partido creado previamente.
 * Registro de jugadores.
+* Registro de equipos.
 |-
 | style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
 | Se crea la alineación.
@@ -72,7 +72,7 @@
 | colspan="2" | 
 * El usuario presiona el botón "Crear Alineación".
 * El sistema muestra el formulario. 
-* El usuario selecciona los jugadores de la alineación.
+* El usuario selecciona los datos de la alineación: equipo y jugadores.
 * El sistema capta los jugadores.
 * El usuario pulsa el botón "Aceptar".
 * El sistema crea la alineación.
@@ -136,6 +136,7 @@
 | colspan="2" | 
 * Alineación creada previamente.
 * Registro de jugadores.
+* Registro de equipos.
 |-
 | style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
 | Se actualiza la alineación.
