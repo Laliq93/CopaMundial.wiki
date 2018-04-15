@@ -62,7 +62,7 @@
 | Usuario.
 |-
 | style="text-align: center; font-weight: bold;" | '''Disparador'''
-| Presionar botón "Crear Alineacion".
+| Presionar botón "Crear Alineación".
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
 |-
@@ -75,7 +75,7 @@
 |-
 | colspan="2" | 
 * El usuario presionó botón "Cancelar". El caso de uso termina.
-* Los datos necesarios para la creación alineación no existen.
+* Los datos necesarios para la creación de alineación no existen.
 |}
 
 ==='''CU_M6_03: Actualizar Partido'''===
@@ -113,5 +113,43 @@
 | colspan="2" | 
 * El usuario presionó botón "Cancelar". El caso de uso termina.
 * El formato de fecha no es valido.
-* Los datos necesarios para la actualizacion del partido no existen: equipos, ciudades o estadios.
+* Los datos necesarios para la creación del partido no existen: equipos, ciudades o estadios.
+|}
+
+==='''CU_M6_02: Actualizar Alineación'''===
+
+{| class="wikitable"
+! style="text-align: center; font-weight: bold;" | Caso de Uso
+! CU_M6_04
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+|-
+| colspan="2" | 
+* Alineación creada previamente.
+* Registro de jugadores.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| Se actualiza la alineación.
+|-
+| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| No se actualiza la alineacion.
+|-
+| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| Usuario.
+|-
+| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| Presionar botón "Actualizar Alineación".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+|-
+| colspan="2" | 
+* El usuario introduce los nuevos jugadores de la alineacion.
+* El sistema registra la nueva alineación.
+* El usuario pulsa el botón "Aceptar".
+|-
+| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+|-
+| colspan="2" | 
+* El usuario presionó botón "Cancelar". El caso de uso termina.
+* Los datos necesarios para la creación de alineación no existen.
 |}
