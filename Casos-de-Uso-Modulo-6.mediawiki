@@ -30,7 +30,7 @@
 | colspan="2" | 
 * El usuario presiona el botón "Crear Partido".
 * El sistema muestra el formulario.
-* El usuario introduce los datos del partido: equipos, fecha, ciudad y estadio.
+* El usuario introduce los datos del partido: equipos, fecha, hora, ciudad y estadio.
 * El sistema capta la los datos del partido.
 * El usuario pulsa el botón "Aceptar".
 * El sistema registra el partido.
@@ -112,7 +112,7 @@
 | colspan="2" | 
 * El usuario selecciona el partido y presiona el botón "Actualizar Partido".
 * El sistema muestra el formulario.
-* El usuario introduce los nuevos datos del partido: equipos, fecha, ciudad y estadio.
+* El usuario introduce los nuevos datos del partido: equipos, fecha, hora, ciudad y estadio.
 * El sistema capta los datos del partido.
 * El usuario pulsa el botón "Aceptar".
 * El sistema actualiza el partido.
