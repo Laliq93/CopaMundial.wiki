@@ -2,7 +2,7 @@
 
 Esta subdivisión del ERS debe poner el producto en la perspectiva con otros productos
 relacionados. Si el producto es independiente y totalmente autónomo, debe declararse
-que así es. Si el SRS define un producto que es un componente de un sistema más
+que así es. Si el ERS define un producto que es un componente de un sistema más
 grande, como frecuentemente ocurre, entonces esta subdivisión debe relacionar los
 requisitos de ese sistema más grande a la funcionalidad del software y debe identificar
 las interfaces entre ese sistema y el software.
