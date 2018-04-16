@@ -8,7 +8,7 @@
    + [Visión general del documento]
 
 * Descripción general:
-   + [Perspectiva del producto]
+   + [Perspectiva del producto](https://github.com/Laliq93/CopaMundial/wiki/Perspectiva-del-producto)
    + [Funciones del producto]
    + [Características de los usuarios]
    + [Suposiciones y Dependencias]
