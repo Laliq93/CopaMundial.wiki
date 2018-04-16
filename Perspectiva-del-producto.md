@@ -12,11 +12,11 @@ las interconexiones, y las interfaces externas pueden ser útiles.
 Esta subdivisión también debe describir cómo el software opera dentro de las varias
 restricciones. Por ejemplo, estos restricciones podrían incluir:
 
-a) las interfaces del Sistema;
-b) las interfaces del Usuario;
-c) las interfaces del Hardware;
-d) las interfaces del Software;
-e) las interfaces de Comunicaciones;
-f) la Memoria;
-g) los Funcionamientos;
-h) los requisitos de adaptación del Site. 
+* a) las interfaces del Sistema;
+* b) las interfaces del Usuario;
+* c) las interfaces del Hardware;
+* d) las interfaces del Software;
+* e) las interfaces de Comunicaciones;
+* f) la Memoria;
+* g) los Funcionamientos;
+* h) los requisitos de adaptación del Site. 
