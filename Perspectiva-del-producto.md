@@ -1,6 +1,6 @@
 ## Perspectiva del producto
 
-El producto es un sistema autónomo e independiente que no interviene ni forma parte de un sistema externo. A continuación, se describirán ciertas funcionalidades y partes del producto para facilitar su uso y la comprensión del mismo.
+El producto es un sistema autónomo e independiente que no interviene ni forma parte de un sistema externo. A continuación, se describirán algunas funcionalidades y partes del producto para facilitar su uso y la comprensión.
 
 •	Interfaces del Sistema: a continuación se presenta una lista de todas las interfaces con las que el usuario va a interinar con el sistema.
 
