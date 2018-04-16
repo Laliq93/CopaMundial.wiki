@@ -1,22 +1,36 @@
 ## Perspectiva del producto
 
-Esta subdivisión del ERS debe poner el producto en la perspectiva con otros productos
-relacionados. Si el producto es independiente y totalmente autónomo, debe declararse
-que así es. Si el ERS define un producto que es un componente de un sistema más
-grande, como frecuentemente ocurre, entonces esta subdivisión debe relacionar los
-requisitos de ese sistema más grande a la funcionalidad del software y debe identificar
-las interfaces entre ese sistema y el software.
-Un diagrama del bloque que muestra los componentes mayores del sistema más grande,
-las interconexiones, y las interfaces externas pueden ser útiles.
+El producto es un sistema autónomo e independiente que no interviene ni forma parte de un sistema externo. A continuación, se describirán ciertas funcionalidades y partes del producto para facilitar su uso y la comprensión del mismo.
 
-Esta subdivisión también debe describir cómo el software opera dentro de las varias
-restricciones. Por ejemplo, estos restricciones podrían incluir:
+•	Interfaces del Sistema: a continuación se presenta una lista de todas las interfaces con las que el usuario va a interinar con el sistema.
 
-* a) las interfaces del Sistema;
-* b) las interfaces del Usuario;
-* c) las interfaces del Hardware;
-* d) las interfaces del Software;
-* e) las interfaces de Comunicaciones;
-* f) la Memoria;
-* g) los Funcionamientos;
-* h) los requisitos de adaptación del Site. 
+o	Interfaz de login.
+
+o	Interfaz de registro.
+
+o	Interfaz de recuperación de contraseña.
+
+o	Interfaz de página de inicio.
+
+o	
+
+o	
+
+o	
+
+o	
+
+o	
+
+o	
+
+o	
+
+o	
+
+o	
+
+o	
+
+•	Interfaces con el usuario: las interfaces están diseñadas para presentar un desplazamiento lógico e intuitivo por parte del usuario a través de ellas, con la finalidad de que la interacción del usuario con el sistema sea agradable. Además de poseer un diseño responsive que permite adaptar la apariencia del aplicativo web al dispositivo que el usuario este utilizando.
+
