@@ -48,39 +48,39 @@
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
 ! CU_M6_02
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+| colspan="2" style="text-align: center; font-weight: bold;" |'''1. Precondiciones''' 
 |-
 | colspan="2" | 
-* Registro de jugadores.
-* Registro de equipos.
+* 1.1.1 Registro de jugadores.
+* 1.1.2 Registro de equipos.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
 | Se crea la alineación.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| style="text-align: center; font-weight: bold;" | '''1.2 Condición Final del Fallo'''
 | No se crea la alineacion.
 |-
-| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| style="text-align: center; font-weight: bold;" | '''1.3 Actor Primario'''
 | Usuario.
 |-
-| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| style="text-align: center; font-weight: bold;" | '''1.4 Disparador'''
 | Presionar botón "Crear Alineación".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''2. Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario presiona el botón "Crear Alineación".
-* El sistema muestra el formulario. 
-* El usuario selecciona los datos de la alineación: equipo y jugadores.
-* El sistema capta los jugadores.
-* El usuario pulsa el botón "Aceptar".
-* El sistema crea la alineación.
+* 2.1 El usuario presiona el botón "Crear Alineación".
+* 2.2 El sistema muestra el formulario. 
+* 2.3 El usuario selecciona los datos de la alineación: equipo y jugadores.
+* 2.4 El sistema verifica la existencia de los jugadores.
+* 2.5 El usuario pulsa el botón "Aceptar".
+* 2.6 El sistema crea la alineación.
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''3. Extensiones'''
 |-
 | colspan="2" | 
-* El usuario presionó botón "Cancelar". El caso de uso termina.
-* Los datos necesarios para la creación de alineación no existen.
+* 2.4 Los datos necesarios para la creación de alineación no existen.
+* 2.5 El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
 ==='''CU_M6_03: Actualizar Partido'''===
@@ -89,39 +89,39 @@
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
 ! CU_M6_03
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+| colspan="2" style="text-align: center; font-weight: bold;" |'''1. Precondiciones''' 
 |-
 | colspan="2" | 
-* Partido creado previamente.
+* 1.1.1 Partido creado previamente.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
 | Se actualiza un partido.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| style="text-align: center; font-weight: bold;" | '''1.2 Condición Final del Fallo'''
 | No se actualiza el partido.
 |-
-| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| style="text-align: center; font-weight: bold;" | '''1.3 Actor Primario'''
 | Usuario.
 |-
-| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| style="text-align: center; font-weight: bold;" | '''1.4 Disparador'''
 | Presionar botón "Actualizar Partido".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''2. Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario selecciona el partido y presiona el botón "Actualizar Partido".
-* El sistema muestra el formulario.
-* El usuario introduce los nuevos datos del partido: equipos, fecha, hora y estadio.
-* El sistema capta los datos del partido.
-* El usuario pulsa el botón "Aceptar".
-* El sistema actualiza el partido.
+* 2.1 El usuario selecciona el partido y presiona el botón "Actualizar Partido".
+* 2.2 El sistema muestra el formulario.
+* 2.3 El usuario introduce los nuevos datos del partido: equipos, fecha, hora y estadio.
+* 2.4 El sistema verifica los datos del partido.
+* 2.5 El usuario pulsa el botón "Aceptar".
+* 2.6 El sistema actualiza el partido.
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''3. Extensiones'''
 |-
 | colspan="2" | 
-* El usuario presionó botón "Cancelar". El caso de uso termina.
-* El formato de fecha no es valido.
-* Los datos necesarios para la creación del partido no existen: equipos, ciudades o estadios.
+* 2.4 El formato de fecha no es valido.
+* 2.4.1 Los datos necesarios para la creación del partido no existen.
+* 2.5 El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
 ==='''CU_M6_04: Actualizar Alineación'''===
@@ -130,39 +130,39 @@
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
 ! CU_M6_04
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+| colspan="2" style="text-align: center; font-weight: bold;" |'''1. Precondiciones''' 
 |-
 | colspan="2" | 
-* Alineación creada previamente.
-* Registro de jugadores.
-* Registro de equipos.
+* 1.1.1 Alineación creada previamente.
+* 1.1.2 Registro de jugadores.
+* 1.1.3 Registro de equipos.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
 | Se actualiza la alineación.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| style="text-align: center; font-weight: bold;" | '''1.2 Condición Final del Fallo'''
 | No se actualiza la alineacion.
 |-
-| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| style="text-align: center; font-weight: bold;" | '''1.3 Actor Primario'''
 | Usuario.
 |-
-| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| style="text-align: center; font-weight: bold;" | '''1.4 Disparador'''
 | Presionar botón "Actualizar Alineación".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''2. Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario selecciona la alineación y presiona el botón "Actualizar Alineación".
-* El sistema muestra el formulario.
-* El usuario selecciona los nuevos jugadores de la alineación.
-* El sistema registra la nueva alineación.
-* El usuario pulsa el botón "Aceptar".
+* 2.1 El usuario selecciona la alineación y presiona el botón "Actualizar Alineación".
+* 2.2 El sistema muestra el formulario.
+* 2.3 El usuario selecciona los nuevos jugadores de la alineación.
+* 2.4 El sistema verifica los datos de la nueva alineación.
+* 2.5 El usuario pulsa el botón "Aceptar".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''3. Extensiones'''
 |-
 | colspan="2" | 
-* El usuario presionó botón "Cancelar". El caso de uso termina.
-* Los datos necesarios para la creación de alineación no existen.
+* 2.4 Los datos necesarios para la creación de alineación no existen.
+* 2.5 El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
 ==='''CU_M6_05: Mostrar Partido y Alineación'''===
@@ -171,39 +171,39 @@
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
 ! CU_M6_05
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+| colspan="2" style="text-align: center; font-weight: bold;" |'''1. Precondiciones''' 
 |-
 | colspan="2" | 
-* Usuario registrado.
-* Partido creado.
-* Alineación creada.
-* Alineación agregada.
+* 1.1.1 Usuario registrado.
+* 1.1.2 Partido creado.
+* 1.1.3 Alineación creada.
+* 1.1.4 Alineación agregada.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
 | Se muestra el partido.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| style="text-align: center; font-weight: bold;" | '''1.2 Condición Final del Fallo'''
 | No se muestra el partido.
 |-
-| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| style="text-align: center; font-weight: bold;" | '''1.3 Actor Primario'''
 | Usuario.
 |-
-| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| style="text-align: center; font-weight: bold;" | '''1.4 Disparador'''
 | Presionar botón "Partidos".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''2. Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario presiona el botón "Partidos".
-* El sistema muestra los partidos.
-* El usuario selecciona el partido.
-* El sistema muestra los detalles del partido.
+* 2.1 El usuario presiona el botón "Partidos".
+* 2.2 El sistema muestra los partidos.
+* 2.3 El usuario selecciona el partido.
+* 2.4 El sistema muestra los detalles del partido.
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''3. Extensiones'''
 |-
 | colspan="2" | 
-* El usuario no consulta los partidos. El caso de uso termina.
-* No hay partidos disponibles.
+* 2.1 El usuario no consulta los partidos. El caso de uso termina.
+* 2.2 No hay partidos disponibles.
 |}
 
 
@@ -213,34 +213,34 @@
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
 ! CU_M6_06
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+| colspan="2" style="text-align: center; font-weight: bold;" |'''1. Precondiciones''' 
 |-
 | colspan="2" | 
-* Partido creado previamente.
+* 1.1.1 Partido creado previamente.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
 | Se elimina un partido.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| style="text-align: center; font-weight: bold;" | '''1.2 Condición Final del Fallo'''
 | No se elimina el partido.
 |-
-| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| style="text-align: center; font-weight: bold;" | '''1.3 Actor Primario'''
 | Usuario.
 |-
-| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| style="text-align: center; font-weight: bold;" | '''1.4 Disparador'''
 | Presionar botón "Eliminar Partido".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''2. Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario selecciona el partido a eliminar.
-* El sistema busca el partido.
-* El usuario presiona el botón "Aceptar".
+* 2.1 El usuario selecciona el partido a eliminar.
+* 2.2 El sistema busca el partido.
+* 2.3 El usuario presiona el botón "Aceptar".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''3. Extensiones'''
 |-
 | colspan="2" | 
-* El usuario presionó botón "Cancelar". El caso de uso termina.
+* 2.3 El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
 ==='''CU_M6_07: Eliminar Alineacion'''===
@@ -249,34 +249,34 @@
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
 ! CU_M6_07
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+| colspan="2" style="text-align: center; font-weight: bold;" |'''1. Precondiciones''' 
 |-
 | colspan="2" | 
-* Alineación creada previamente.
+* 1.1.1 Alineación creada previamente.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
 | Se elimina la alineación.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| style="text-align: center; font-weight: bold;" | '''1.2 Condición Final del Fallo'''
 | No se elimina la alineación.
 |-
-| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| style="text-align: center; font-weight: bold;" | '''1.3 Actor Primario'''
 | Usuario.
 |-
-| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| style="text-align: center; font-weight: bold;" | '''1.4 Disparador'''
 | Presionar botón "Eliminar Alineación".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''2. Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario selecciona la alineación a eliminar.
-* El sistema busca la alineación.
-* El usuario presiona el botón "Aceptar".
+* 2.1 El usuario selecciona la alineación a eliminar.
+* 2.2 El sistema busca la alineación.
+* 2.3 El usuario presiona el botón "Aceptar".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''3. Extensiones'''
 |-
 | colspan="2" | 
-* El usuario presionó botón "Cancelar". El caso de uso termina.
+* 2.3 El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
 ==='''CU_M6_08: Agregar Alineación'''===
@@ -285,37 +285,37 @@
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
 ! CU_M6_08
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" |''' Precondiciones''' 
+| colspan="2" style="text-align: center; font-weight: bold;" |'''1. Precondiciones''' 
 |-
 | colspan="2" | 
-* Registro de partido.
-* Registro de alineación.
+* 1.1.1 Registro de partido.
+* 1.1.2 Registro de alineación.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Éxito'''
+| style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
 | Se agrega la alineación al partido.
 |-
-| style="text-align: center; font-weight: bold;" | '''Condición Final del Fallo'''
+| style="text-align: center; font-weight: bold;" | '''1.2 Condición Final del Fallo'''
 | No se agrega la alineación.
 |-
-| style="text-align: center; font-weight: bold;" | '''Actor Primario'''
+| style="text-align: center; font-weight: bold;" | '''1.3 Actor Primario'''
 | Usuario.
 |-
-| style="text-align: center; font-weight: bold;" | '''Disparador'''
+| style="text-align: center; font-weight: bold;" | '''1.4 Disparador'''
 | Presionar botón "Agregar Alineación".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Escenario Principal de Éxito'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''2. Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* El usuario selecciona el partido.
-* El sistema muestra el formulario.
-* El usuario pulsa el botón "Agregar Alineación".
-* El sistema muestra las alineaciones.
-* El usuario selecciona la alinearon de la lista.
-* El sistema agrega la alineación al equipo.
-* El usuario presiona el botón "Aceptar".
+* 2.1 El usuario selecciona el partido.
+* 2.2 El sistema muestra el formulario.
+* 2.3 El usuario pulsa el botón "Agregar Alineación".
+* 2.4 El sistema muestra las alineaciones.
+* 2.5 El usuario selecciona la alinearon de la lista.
+* 2.6 El sistema agrega la alineación al equipo.
+* 2.7 El usuario presiona el botón "Aceptar".
 |-
-| colspan="2" style="text-align: center; font-weight: bold;" | '''Extensiones'''
+| colspan="2" style="text-align: center; font-weight: bold;" | '''3. Extensiones'''
 |-
 | colspan="2" | 
-* El usuario presionó el botón "Cancelar". El caso de uso termina.
+* 2.7 El usuario presionó el botón "Cancelar". El caso de uso termina.
 |}
