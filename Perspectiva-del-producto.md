@@ -1,6 +1,6 @@
 ## Perspectiva del producto
 
-Esta subdivisión del SRS debe poner el producto en la perspectiva con otros productos
+Esta subdivisión del ERS debe poner el producto en la perspectiva con otros productos
 relacionados. Si el producto es independiente y totalmente autónomo, debe declararse
 que así es. Si el SRS define un producto que es un componente de un sistema más
 grande, como frecuentemente ocurre, entonces esta subdivisión debe relacionar los
