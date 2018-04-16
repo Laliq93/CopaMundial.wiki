@@ -30,7 +30,7 @@
 * 2.1 El usuario presiona el botón "Crear Partido".
 * 2.2 El sistema muestra el formulario.
 * 2.3 El usuario introduce los datos del partido: equipos, fecha, hora y estadio.
-* 2.4 El sistema valida los datos del partido.
+* 2.4 El sistema verifica los datos del partido.
 * 2.5 El usuario pulsa el botón "Aceptar".
 * 2.6 El sistema registra el partido.
 |-
