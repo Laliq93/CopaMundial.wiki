@@ -1,3 +1,3 @@
 *Referencias*
 =====
-* IEEE std. 8-30. IEEE “Recomended practice for software requirements specifications”, IEEE, 2011.
+* IEEE Recommended Practice for Software Requirements Specification. ANSI/IEEE 830, 1998.
