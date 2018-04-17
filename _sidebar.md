@@ -4,7 +4,7 @@
    + [Propósito]
    + [Ámbito del Sistema]
    + [Definiciones, acrónimos y abreviaturas](https://github.com/Laliq93/CopaMundial/wiki/Definiciones,-Acr%C3%B3nimos-y-Abreviaciones)
-   + [Referencias]
+   + [Referencias](https://github.com/Laliq93/CopaMundial/wiki/Referencias)
    + [Visión general del documento]
 
 * Descripción general:
