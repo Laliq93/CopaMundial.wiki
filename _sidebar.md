@@ -3,7 +3,7 @@
 * Introducción:
    + [Propósito]
    + [Ámbito del Sistema]
-   + [Definiciones, acrónimos y abreviaturas]
+   + [Definiciones, acrónimos y abreviaturas](https://github.com/Laliq93/CopaMundial/wiki/Definiciones,-Acr%C3%B3nimos-y-Abreviaciones)
    + [Referencias]
    + [Visión general del documento]
 
