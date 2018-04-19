@@ -107,7 +107,7 @@
 |-
 |colspan="2"|
 1. El usuario presiona el botón "Cancelar", el caso de uso termina. <br>
-2. El usuario presiona el botón "Eliminar", pero no esta seguro de eliminar el logro,<br> asi que el usuario presiona el botón de "No estoy seguro". 
+2. El usuario presiona el botón "Eliminar", pero no esta seguro de eliminar el logro,<br> asi que el usuario presiona el botón de "No estoy seguro". <br>
 3. El sistema va al paso 3
 |-
 |-
