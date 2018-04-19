@@ -4,27 +4,30 @@
 **1. Información Característica**
 
 **1.1. Pre-condiciones:**
-* > Usuario-Admin debe estar registrado en el sistema. 
-
+* > 1.1.1 Usuario-Admin debe estar registrado en el sistema. 
 
 **1.2. Condición final de éxito:**
-
+* > 1.2.1 Usuario-Admin agrega la ciudad exitosamente.
 
 **1.3. Condición final de fallo:**
-
+* > 1.3.1 Usuario-Admin no logra agregar la ciudad exitosamente.
 
 
 **1.4. Actor primario:**
 
-## **Usuario del sistema.**
+## **Usuario Administrador.**
 
 ## **1.5. Disparador:**
 
-
+## **El usuario-Admin presiona el botón "Agregar ciudad".**
 
 ## **2. Escenario principal de éxito**
-
-
+* > 2.1 El usuario-Admin presiona el botón "Agregar ciudad".
+* >2.2 El sistema muestra la ventana "Introducir ciudad".
+* >2.3 El usuario introduce la información de la ciudad y presiona el botón "Guardar ciudad".
+* >2.4  El sistema valida que la sintaxis y/o formato sea correcto, agrega la cuidad y muestra la notificación "Ciudad 
+        agregada satisfactoriamente".
+* >2.5 El usuario-Admin presiona el botón "Aceptar". _**El caso de uso termina**_.
 ## **3. Extensiones**
 
 
