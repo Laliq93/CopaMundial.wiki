@@ -41,16 +41,18 @@ El sistema (inserte nombre de la app) posee un módulo para la gestión de parti
 
 ## **Módulo para la gestión de logros**
 
+![En construccion :D](http://cortinasmagaly.esy.es/wp-content/uploads/2015/07/enConstruccion.png)
 (En construcción :D)
-
 ## **Módulo para la gestión de apuestas**
 
 El sistema (inserte nombre de la app) posee un módulo para la gestión de apuestas el cual le permitirá al usuario final compartir su opinión acerca de un partido y su posible resultado con la comunidad indicando: la victoria, empate o derrota de uno de los equipos en el partido. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de apuestas, como lo indica el nombre del módulo, que abarca la consulta, agregación, modificación y eliminación del mismo.
 
 ## **Módulo para la gestión de desempeño y estadísticas**
 
+![En construccion :D](http://cortinasmagaly.esy.es/wp-content/uploads/2015/07/enConstruccion.png)
 (En construcción :D)
 
 ## **Módulo para la gestión de usuario y configuración**
 
+![En construccion :D](http://cortinasmagaly.esy.es/wp-content/uploads/2015/07/enConstruccion.png)
 (En construcción :D)
