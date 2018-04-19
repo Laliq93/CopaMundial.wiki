@@ -27,5 +27,5 @@
 
 
 
-4. Sub-variaciones
-5. Planificación
+**4. Sub-variaciones**
+**5. Planificación**
