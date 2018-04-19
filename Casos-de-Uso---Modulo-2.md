@@ -1,5 +1,6 @@
 **Caso de Uso: Agregar Ciudad**
 **Código: CU_M2_01**
+
 **1. Información Característica**
 **1.1. Pre-condiciones:**
 * Usuario-Admin debe estar registrado en el sistema. 
