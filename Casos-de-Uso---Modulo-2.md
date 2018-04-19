@@ -75,12 +75,11 @@ El usuario-Admin presiona el botón "Modificar ciudad".
        notificación "Guardado Exitosamente".
 * >2.7 El usuario-Admin presiona el botón "Aceptar". _**El caso de uso termina.**_
 ## *3. Extensiones**
-* >2.6 El usuario presiona el botón "Cancelar"._**El caso de uso termina.**_
-* >2.4 La información introducida es incorrecta.
-   * > 2.4.1 Muestra mensaje de error y regresa al paso 2.3.
-
-
-
-
+* >2.1 El usuario presiona el botón "Cancelar"._**El caso de uso termina.**_
+* >2.3 El usuario presiona el botón "Cancelar"._**El caso de uso termina.**_
+* >2.4 La ciudad introducida no existe en el sistema
+       * >2.4.1 Muestra mensaje de error y regresa al paso 3.
+* >2.6 Información introducida incorrecta
+       * >2.6 Muestra mensaje de error y vuelve al paso 5.
 ## **4. Sub-variaciones**
 ## **5. Planificación**
