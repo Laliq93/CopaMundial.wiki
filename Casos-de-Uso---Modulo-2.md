@@ -190,6 +190,7 @@ El usuario ingresa el nombre de la ciudad y presiona el botón "Buscar ciudad".
 
 ## *3. Extensiones*
 * >2.2 La ciudad a buscar no existe.
+
       * >2.2.1 Muestra mensaje de error y vuelve al paso 2.1.
 ## **4. Sub-variaciones**
 ## **5. Planificación**
