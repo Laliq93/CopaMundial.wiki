@@ -1,6 +1,6 @@
 {| 
 !Caso de Uso
-|CU_07_01: Crear Logros
+|CU_M7_01: Crear Logros
 |-
 !colspan="2"|Precondiciones
 |-
