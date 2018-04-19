@@ -2,7 +2,7 @@
 ***
 * Introducción:
    + [Propósito]
-   + [Ámbito del Sistema]
+   + [Ámbito del Sistema](https://github.com/Laliq93/CopaMundial/wiki/%C3%81mbito-del-sistema)
    + [Definiciones, acrónimos y abreviaturas](https://github.com/Laliq93/CopaMundial/wiki/Definiciones,-Acr%C3%B3nimos-y-Abreviaciones)
    + [Referencias](https://github.com/Laliq93/CopaMundial/wiki/Referencias)
    + [Visión general del documento]
