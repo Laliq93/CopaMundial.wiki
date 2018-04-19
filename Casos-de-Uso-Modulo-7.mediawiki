@@ -62,7 +62,7 @@
 #Prioridad: Alta
 #Fecha: 24/04/2018
 |}
-
+==''' '''==
 {| 
 !Caso de uso
 |Eliminar Logro
@@ -123,7 +123,7 @@
 #Prioridad: Media
 #Fecha: 24/04/2018
 |}
-
+==''' '''==
 {| 
 !Caso de uso
 |Actualizar Logro
