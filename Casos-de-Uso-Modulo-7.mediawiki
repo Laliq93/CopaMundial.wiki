@@ -1,4 +1,6 @@
 =='''Modulo 1.7: Gestión de Logros.'''==
+
+==='''CU_M7_01: Crear Logro'''===
 {| 
 !Caso de uso
 |Crear Logro
@@ -62,7 +64,7 @@
 #Prioridad: Alta
 #Fecha: 24/04/2018
 |}
-==''' '''==
+==='''CU_M7_02: Eliminar Logro'''===
 {| 
 !Caso de uso
 |Eliminar Logro
@@ -123,7 +125,7 @@
 #Prioridad: Media
 #Fecha: 24/04/2018
 |}
-==''' '''==
+==='''CU_M7_03: Actualizar Logro'''===
 {| 
 !Caso de uso
 |Actualizar Logro
@@ -197,7 +199,7 @@
 #Prioridad: Alta
 #Fecha: 24/04/2018
 |}
-==''' '''==
+==='''CU_M7_04: Consultar Logro'''===
 {| 
 !Caso de uso
 |Consultar Logro
