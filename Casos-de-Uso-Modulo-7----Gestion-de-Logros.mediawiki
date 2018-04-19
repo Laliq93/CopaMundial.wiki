@@ -25,8 +25,14 @@
 |colspan="2"|
 # Presionar el botón "Crear logro".
 # El sistema direcciona al usuario a la ventana de "Crear logro".
-# Texto aqui.
-# Texto aqui.
+# El usuario selecciona un partido.
+# El sistema muestra al usuario los partidos que aun no se han realizado.
+# El usuario elije un partido.
+# El usuario coloca una descripcion del partido.
+# El sistema valida si el texto ingresado por el usuario es valido.
+# El usuario ingresa una tasa, la cual corresponde con el valor del logro.
+# El sistema valida si el monto ingresado por el usuario es valido.
+#
 #Fin del caso de uso.
 
 |-
