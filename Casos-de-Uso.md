@@ -1,6 +1,6 @@
 ## Casos De Uso
 * [Módulo 1](https://github.com/Laliq93/CopaMundial/wiki/Casos-de-Uso---Modulo-1)
-* [Módulo 2]
+* [Módulo 2](https://github.com/Laliq93/CopaMundial/wiki/Casos-de-Uso---Modulo-2)
 * [Módulo 3]
 * [Módulo 4]
 * [Módulo 5]
