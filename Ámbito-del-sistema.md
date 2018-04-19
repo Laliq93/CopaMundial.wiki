@@ -33,3 +33,24 @@ El sistema (inserte nombre de la app) posee un módulo para la gestión de equip
 ## **Módulo de gestión de jugadores**
 
 El sistema (inserte nombre de la app) posee un módulo para la gestión de los jugadores el cual le permitirá al usuario final saber quiénes son los jugadores que participarán, con información detallada sobre cada jugador como nombre completo, lugar y fecha de nacimiento, altura, selección y club de fútbol al que pertenece, entre otras características, fundación y participaciones en mundiales anteriores. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de las equipos, como lo indica el nombre del módulo, que abarca la consulta, agregación, modificación y eliminación del mismo.
+
+
+## **Módulo para la gestión de partidos y alineación**
+
+El sistema (inserte nombre de la app) posee un módulo para la gestión de partidos y alineación el cual le permitirá al usuario final saber cuales son los partidos y la alineación de cada equipo en cada partido, con información detallada sobre cada alineación y partido, resultado y fase del torneo en la que se encuentra el partido. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de partidos y alineación, como lo indica el nombre del módulo, que abarca la consulta, agregación, modificación y eliminación de los mismos.
+
+## **Módulo para la gestión de logros**
+
+(En construcción :D)
+
+## **Módulo para la gestión de apuestas**
+
+El sistema (inserte nombre de la app) posee un módulo para la gestión de apuestas el cual le permitirá al usuario final compartir su opinión acerca de un partido y su posible resultado con la comunidad indicando: la victoria, empate o derrota de uno de los equipos en el partido. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de apuestas, como lo indica el nombre del módulo, que abarca la consulta, agregación, modificación y eliminación del mismo.
+
+## **Módulo para la gestión de desempeño y estadísticas**
+
+(En construcción :D)
+
+## **Módulo para la gestión de usuario y configuración**
+
+(En construcción :D)
