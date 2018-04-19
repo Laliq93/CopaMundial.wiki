@@ -23,30 +23,31 @@
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# Presionar el botón "Crear logro".
+# El usuario presiona el botón "Crear logro".
 # El sistema direcciona al usuario a la ventana de "Crear logro".
 # El usuario selecciona un partido.
 # El sistema muestra al usuario los partidos que aun no se han realizado.
 # El usuario elije un partido.
 # El usuario coloca una descripcion del partido.
-# El sistema valida si el texto ingresado por el usuario es valido.
+# El sistema valida si el texto ingresado por el usuario es válido.
 # El usuario ingresa una tasa, la cual corresponde con el valor del logro.
-# El sistema valida si el monto ingresado por el usuario es valido.
-#
+# El sistema valida si el monto ingresado por el usuario es válido.
+# El usuario presiona el botón "Crear"
+# El sistema registra un nuevo logro y lo activa.
 #Fin del caso de uso.
 
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-3. Texto aqui.,<br>Texto aqui. <br>
-4. Texto aqui.,<br> Texto aqui..
+3. El usuario presiona el botón "Cancelar",<br> el caso de uso termina. <br>
+4. El usuario ingresa una descripcion invalida,<br> Texto aqui..
 
 |-
 !colspan="2"|Planificación
 |-
 |colspan="2"|
 #Prioridad: Alta
-#Fecha: 12/11/2017
+#Fecha: 24/04/2018
 |}
 
