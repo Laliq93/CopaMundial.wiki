@@ -1,25 +1,25 @@
-**Caso de Uso: Agregar Ciudad**
-**Código: CU_M2_01**
+## **Caso de Uso: Agregar Ciudad**
+## **Código: CU_M2_01**
 
-**1. Información Característica**
+## **1. Información Característica**
 
-**1.1. Pre-condiciones:**
+## **1.1. Pre-condiciones:**
 * > 1.1.1 Usuario-Admin debe estar registrado en el sistema. 
 
-**1.2. Condición final de éxito:**
+## **1.2. Condición final de éxito:**
 * > 1.2.1 Usuario-Admin agrega la ciudad exitosamente.
 
-**1.3. Condición final de fallo:**
+## **1.3. Condición final de fallo:**
 * > 1.3.1 Usuario-Admin no logra agregar la ciudad exitosamente.
 
 
-**1.4. Actor primario:**
+## **1.4. Actor primario:**
 
-## **Usuario Administrador.**
+ Usuario Administrador.
 
 ## **1.5. Disparador:**
 
-## **El usuario-Admin presiona el botón "Agregar ciudad".**
+El usuario-Admin presiona el botón "Agregar ciudad".
 
 ## **2. Escenario principal de éxito**
 * > 2.1 El usuario-Admin presiona el botón "Agregar ciudad".
@@ -34,5 +34,5 @@
 
 
 
-## **4. Sub-variaciones**
+##**4. Sub-variaciones**
 ## **5. Planificación**
