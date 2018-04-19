@@ -30,6 +30,6 @@ El módulo permitirá a los usuarios desplegar en la página de “inicio” un 
 
 El sistema (inserte nombre de la app) posee un módulo para la gestión de equipos que le permitirá al usuario final saber cuáles son los equipos que participarán, con información detallada sobre el equipo como el nombre, fundación y participaciones en mundiales anteriores. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de las equipos, como lo indica el nombre del módulo, que abarca la consulta, agregación, modificación y eliminación del mismo.
  
-## ** Módulo de gestión de jugadores**
+## **Módulo de gestión de jugadores**
 
 El sistema (inserte nombre de la app) posee un módulo para la gestión de los jugadores el cual le permitirá al usuario final saber quiénes son los jugadores que participarán, con información detallada sobre cada jugador como nombre completo, lugar y fecha de nacimiento, altura, selección y club de fútbol al que pertenece, entre otras características, fundación y participaciones en mundiales anteriores. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de las equipos, como lo indica el nombre del módulo, que abarca la consulta, agregación, modificación y eliminación del mismo.
