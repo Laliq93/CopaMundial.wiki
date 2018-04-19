@@ -1,27 +1,27 @@
-Código: CU_M1_01
-1. Información Característica
-1.1. Pre-condiciones:
+**Código: CU_M2_01**
+**1. Información Característica**
+**1.1. Pre-condiciones:**
 
 
-1.2. Condición final de éxito:
+**1.2. Condición final de éxito:**
 
 
-1.3. Condición final de fallo:
-
-
-
-1.4. Actor primario:
-
-Usuario del sistema.
-
-1.5. Disparador:
+**1.3. Condición final de fallo:**
 
 
 
-2. Escenario principal de éxito
+**1.4. Actor primario:**
+
+**Usuario del sistema.**
+
+**1.5. Disparador:**
 
 
-3. Extensiones
+
+**2. Escenario principal de éxito**
+
+
+**3. Extensiones**
 
 
 
