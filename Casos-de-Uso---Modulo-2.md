@@ -29,10 +29,12 @@ El usuario-Admin presiona el botón "Agregar ciudad".
         agregada satisfactoriamente".
 * >2.5 El usuario-Admin presiona el botón "Aceptar". _**El caso de uso termina**_.
 ## **3. Extensiones**
+* >2.2 El usuario presiona el botón "Cancelar"._**El caso de uso termina.**_
+* >2.4 La información introducida es incorrecta.
+   * > 2.4.1 Muestra mensaje de error y regresa al paso 2.3.
 
 
 
 
-
-##**4. Sub-variaciones**
+## **4. Sub-variaciones**
 ## **5. Planificación**
