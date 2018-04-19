@@ -81,15 +81,12 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ## Módulo 7
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
-| RF_07_01 | TEXTO AQUI. | Alta |
-| RF_07_02 | TEXTO AQUI.	| Alta |
-| RF_07_03 | TEXTO AQUI.| Alta |
-| RF_07_04 | TEXTO AQUI.| Alta | 
-| RF_07_05 |TEXTO AQUI.	| Alta |
-| RF_07_06 | TEXTO AQUI. | Alta |
-| RF_07_07 | TEXTO AQUI. | Alta |
-| RF_07_08 | TEXTO AQUI.	| Alta |
-| RF_07_09 | TEXTO AQUI. | Alta |
+| RF_07_01 | El sistema permitirá el registro de logros. | Alta |
+| RF_07_02 | El sistema permitirá consultar la lista de logros registrados. | Alta |
+| RF_07_03 | El sistema permitirá activar o desactivar los logros.| Alta |
+| RF_07_04 | El sistema permitirá eliminar los logros..| Alta | 
+| RF_07_05 | El sistema permitirá actualizar logros.| Alta |
+| RF_07_06 | El sistema permitirá actualizar el estatus de cada logro. | Alta |
 
 ## Módulo 8
 | Identificador | Requerimiento | Prioridad |
