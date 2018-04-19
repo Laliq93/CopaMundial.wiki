@@ -231,7 +231,7 @@
 # El usuario presiona el botón "Consultar logro".
 # El sistema direcciona al usuario a la ventana de "Consultar logro".
 # El usuario consulta un logro.
-# El sistema muestra al usuario los logros que se han registrado.
+# El sistema muestra al usuario los logros que se han registrado por partido.
 # Fin del caso de uso.
 
 |-
