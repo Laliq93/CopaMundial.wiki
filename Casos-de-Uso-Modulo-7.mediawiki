@@ -93,7 +93,7 @@
 |colspan="2"|
 # El usuario presiona el botón "Eliminar logro".
 # El sistema direcciona al usuario a la ventana de "Eliminar logro".
-# El usuario busca un logro.
+# El usuario consulta un logro.
 # El sistema muestra al usuario los logros que se han registrado.
 # El usuario elije un logro.
 # El usuario presiona el botón "Eliminar"
