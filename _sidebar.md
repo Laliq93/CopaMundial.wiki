@@ -16,7 +16,7 @@
 
 * Requerimientos:
    + [Especificación de estándar para la identificación de requerimientos] 
-   + [Requerimientos Funcionales]
+   + [Requerimientos Funcionales](https://github.com/Laliq93/CopaMundial/wiki/Requerimientos-Funcionales)
    + [Requerimientos no funcionales](https://github.com/Laliq93/CopaMundial/wiki/Requerimientos-No-Funcionales)
 
 
