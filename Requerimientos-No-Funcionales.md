@@ -4,8 +4,8 @@ A continuación se describen los Requerimientos No Funcionales.
 
 |  Identificador    |      Requerimiento      |     Prioridad     |
 |:----------------------:|:-----------------------------------------------------------:|:-----------:|
-| RNF_01 | El sistema Mundial UCAB garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema. | Alta |
-| RNF_02 | El sistema Mundial UCAB FrontOffice y BackOffice requeriran de conexión a internet. | Alta |
-| RNF_03 | El sistema Mundial UCAB FrontOffice sólo será ejecutado a través de computadoras. | Alta |
-| RNF_04 | El sistema Mundial UCAB BackOffice sólo será ejecutado a través de computadoras| Alta |
-| RNF_05 | El sistema Mundial UCAB requerirá ser alojado en un servidor que cumpla con los requerimientos mínimos para su ejecución estable: Memoria RAM 2GB, Memoria Cache 128kb de nivel 1, Procesador Intel Core i3.| Alta |
+| MU_RNF_01 | El sistema Mundial UCAB garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema. | Alta |
+| MU_RNF_02 | El sistema Mundial UCAB FrontOffice y BackOffice requeriran de conexión a internet. | Alta |
+| MU_RNF_03 | El sistema Mundial UCAB FrontOffice sólo será ejecutado a través de computadoras. | Alta |
+| MU_RNF_04 | El sistema Mundial UCAB BackOffice sólo será ejecutado a través de computadoras| Alta |
+| MU_RNF_05 | El sistema Mundial UCAB requerirá ser alojado en un servidor que cumpla con los requerimientos mínimos para su ejecución estable: Memoria RAM 2GB, Memoria Cache 128kb de nivel 1, Procesador Intel Core i3.| Alta |
