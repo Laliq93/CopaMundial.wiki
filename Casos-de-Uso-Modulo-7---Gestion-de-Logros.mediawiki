@@ -5,21 +5,20 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# Texto aqui.
-# Texto aqui.
+# Ser un usuario administrador.
 
 |-
 !Condición Final del Éxito
-|Texto aqui.
+|Usuario crea un nuevo logro.
 |-
 !Condición Final de Fallo
-|Texto aqui.
+|No se realiza la operacion de crear logro.
 |-
 !Actor Primario
-|Texto aqui.
+|Usuario administrador.
 |-
 !Disparador
-|Texto aqui.
+|Botón "Crear Logro".
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
