@@ -4,7 +4,7 @@
 **1. Información Característica**
 
 **1.1. Pre-condiciones:**
-* Usuario-Admin debe estar registrado en el sistema. 
+* > Usuario-Admin debe estar registrado en el sistema. 
 
 
 **1.2. Condición final de éxito:**
