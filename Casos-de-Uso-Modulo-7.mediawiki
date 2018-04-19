@@ -159,15 +159,15 @@
 # El sistema muestra una ventana <br> para actualizar los atributos del logro seleccionado por el usuario.
 # El usuario selecciona un partido.
 # El sistema muestra al usuario los partidos que aun no se han realizado.
-# El usuario elije un partido.
-# El sistema verifica si el logro elejido por el usuario no posee logros asociados.
+# El usuario selecciona un partido.
+# El sistema verifica si el partido seleccionado por el usuario no posee logros asociados.
 # El usuario modifica la descripción del logro.
 # El sistema verifica si la descripcion ingresada por el usuario es válida.
 # El usuario modifica la tasa que corresponde al logro.
 # El sistema verifica si la tasa ingresada por el usuario es válida.
 # El usuario desactiva el logro seleccionado.
 # El sistema no muestra el logro seleccionado a los usuarios.
-# El usuario selecciona el estatus en que se encuentra el logro.
+# El usuario modifica el estatus en que se encuentra el logro.
 # El sistema modifica el estatus del logro.
 # El usuario presiona el botón "Actualizar"
 # El sistema actualiza el logro.
@@ -178,9 +178,12 @@
 |-
 |colspan="2"|
 1. El usuario presiona el botón "Cancelar", el caso de uso termina. <br>
-2. El usuario presiona el botón "Eliminar", pero no esta seguro de eliminar el logro.<br>
-3. El usuario presiona el botón de "No estoy seguro". <br> 
-4. El sistema va al paso 3.
+2. El usuario selecciona un partido que posee un logro asociado. <br>
+3. El sistema muestra un mensaje de error y regresa al paso 5. <br>
+2. El usuario ingresa una descripcion invalida.  <br>
+3. El sistema muestra in mensaje de error, se regresa al paso 6.  <br>
+4. El usuario ingresa una tasa incorrecta.  <br>
+5. El sistema muestra un mensaje de error y se regresa al paso 8.
 |-
 |-
 !colspan="2"|Sub-variaciones
@@ -191,6 +194,6 @@
 !colspan="2"|Planificación
 |-
 |colspan="2"|
-#Prioridad: Media
+#Prioridad: Alta
 #Fecha: 24/04/2018
 |}
