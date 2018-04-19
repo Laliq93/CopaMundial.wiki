@@ -249,6 +249,6 @@
 !colspan="2"|Planificación
 |-
 |colspan="2"|
-#Prioridad: Media
+#Prioridad: Alta
 #Fecha: 24/04/2018
 |}
