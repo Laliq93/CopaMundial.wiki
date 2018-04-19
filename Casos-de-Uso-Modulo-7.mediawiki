@@ -1,6 +1,8 @@
 =='''Modulo 1.7: Gestión de Logros.'''==
-==='''Caso de uso: Crear Logro'''===
 {| 
+!Caso de uso
+|Crear Logro
+|- 
 !Código
 |CU_M7_01
 |- 
