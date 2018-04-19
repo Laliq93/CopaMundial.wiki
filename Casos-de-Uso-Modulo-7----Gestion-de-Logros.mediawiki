@@ -40,10 +40,10 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1. El usuario presiona el botón "Cancelar",<br> el caso de uso termina. <br>
-2. El usuario ingresa una descripcion invalida.
-3. El sistema muestra in mensaje de error, se regresa al paso 6.
-4. El usuario ingresa una tasa incorrecta.
+1. El usuario presiona el botón "Cancelar", el caso de uso termina. <br>
+2. El usuario ingresa una descripcion invalida.  <br>
+3. El sistema muestra in mensaje de error, se regresa al paso 6.  <br>
+4. El usuario ingresa una tasa incorrecta.  <br>
 5. El sistema muestra un mensaje de error y se regresa al paso 8.
 |-
 !colspan="2"|Planificación
