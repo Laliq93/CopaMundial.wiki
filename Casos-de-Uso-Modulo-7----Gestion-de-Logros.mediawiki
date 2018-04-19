@@ -46,6 +46,12 @@
 4. El usuario ingresa una tasa incorrecta.  <br>
 5. El sistema muestra un mensaje de error y se regresa al paso 8.
 |-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+1. 
+|-
 !colspan="2"|Planificación
 |-
 |colspan="2"|
