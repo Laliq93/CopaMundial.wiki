@@ -63,3 +63,62 @@
 #Fecha: 24/04/2018
 |}
 
+{| 
+!Caso de uso
+|Eliminar Logro
+|- 
+!Código
+|CU_M7_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Ser un usuario administrador.
+
+|-
+!Condición Final del Éxito
+|Usuario elimina un logro.
+|-
+!Condición Final de Fallo
+|No se realiza la operacion de eliminar logro.
+|-
+!Actor Primario
+|Usuario administrador.
+|-
+!Disparador
+|Botón "Eliminar Logro".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona el botón "Eliminar logro".
+# El sistema direcciona al usuario a la ventana de "Eliminar logro".
+# El usuario busca un logro.
+# El sistema muestra al usuario los logros que se han registrado.
+# El usuario elije un logro.
+# El usuario presiona el botón "Eliminar"
+# El sistema muestra una ventana de <br> si el usuario esta seguro en eliminar ese logro.
+# El usuario presiona el botón "Ok"
+# El sistema elimina el logro.
+#Fin del caso de uso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. El usuario presiona el botón "Cancelar", el caso de uso termina. <br>
+2. El usuario presiona el botón "Eliminar", pero no esta seguro de eliminar el logro,<br> asi que el usuario presiona el botón de "No estoy seguro". 
+3. El sistema va al paso 3
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 24/04/2018
+|}
