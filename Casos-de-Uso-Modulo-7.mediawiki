@@ -9,7 +9,7 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# Ser un usuario administrador.
+#Ser un usuario administrador.
 
 |-
 !Condición Final del Éxito
