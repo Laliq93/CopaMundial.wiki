@@ -1,7 +1,7 @@
 ## Documento ERS
 ***
 * Introducción:
-   + [Propósito]
+   + [Propósito](https://github.com/Laliq93/CopaMundial/wiki/Prop%C3%B3sito)
    + [Ámbito del Sistema](https://github.com/Laliq93/CopaMundial/wiki/%C3%81mbito-del-sistema)
    + [Definiciones, acrónimos y abreviaturas](https://github.com/Laliq93/CopaMundial/wiki/Definiciones,-Acr%C3%B3nimos-y-Abreviaciones)
    + [Referencias](https://github.com/Laliq93/CopaMundial/wiki/Referencias)
