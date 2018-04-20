@@ -41,8 +41,8 @@ El sistema COPA MUNDIAL posee un módulo para la gestión de partidos y alineaci
 
 ## **Módulo para la gestión de logros**
 
-![En construccion :D](http://cortinasmagaly.esy.es/wp-content/uploads/2015/07/enConstruccion.png)
-(En construcción :D)
+El sistema COPA MUNDIAL posee un módulo para la gestión de logros el cual le permitirá al usuario final saber cuales son los partidos a los que puede realizar apuestas, con información detallada sobre cada logro y la tasa de apuesta. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de logros, como lo indica el nombre del módulo, que abarca la consulta, agregación, actualización, eliminación, activacion y desactivación de los mismos.
+
 ## **Módulo para la gestión de apuestas**
 
 El sistema COPA MUNDIAL posee un módulo para la gestión de apuestas el cual le permitirá al usuario final compartir su opinión acerca de un partido y su posible resultado con la comunidad indicando: la victoria, empate o derrota de uno de los equipos en el partido. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de apuestas, como lo indica el nombre del módulo, que abarca la consulta, agregación, modificación y eliminación del mismo.
