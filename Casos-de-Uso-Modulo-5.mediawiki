@@ -1,0 +1,221 @@
+=='''Modulo 1.5: Gestión de Jugadores.'''==
+
+==='''CU_M5_01: Crear Jugador'''===
+{| 
+!Caso de uso
+|Crear Jugador
+|- 
+!Código
+|CU_M5_01
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#TEXTO AQUI.<br>
+|-
+!Condición Final del Éxito
+|TEXTO AQUI.
+|-
+!Condición Final de Fallo
+|TEXTO AQUI.
+|-
+!Actor Primario
+|TEXTO AQUI.
+|-
+!Disparador
+|TEXTO AQUI.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
+
+==='''CU_M5_02: Mostrar Jugador'''===
+{| 
+!Caso de uso
+|Mostrar Jugador
+|- 
+!Código
+|CU_M5_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#TEXTO AQUI.<br>
+|-
+!Condición Final del Éxito
+|TEXTO AQUI.
+|-
+!Condición Final de Fallo
+|TEXTO AQUI.
+|-
+!Actor Primario
+|TEXTO AQUI.
+|-
+!Disparador
+|TEXTO AQUI.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
+
+==='''CU_M5_03: Modificar Jugador'''===
+{| 
+!Caso de uso
+|Modificar Jugador
+|- 
+!Código
+|CU_M5_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#TEXTO AQUI.<br>
+|-
+!Condición Final del Éxito
+|TEXTO AQUI.
+|-
+!Condición Final de Fallo
+|TEXTO AQUI.
+|-
+!Actor Primario
+|TEXTO AQUI.
+|-
+!Disparador
+|TEXTO AQUI.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
+
+==='''CU_M5_04: Eliminar Jugador'''===
+{| 
+!Caso de uso
+|Eliminar Jugador
+|- 
+!Código
+|CU_M5_04
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#TEXTO AQUI.<br>
+|-
+!Condición Final del Éxito
+|TEXTO AQUI.
+|-
+!Condición Final de Fallo
+|TEXTO AQUI.
+|-
+!Actor Primario
+|TEXTO AQUI.
+|-
+!Disparador
+|TEXTO AQUI.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+# TEXTO AQUI.
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+
+|-
+|colspan="2"|
+
+|}
