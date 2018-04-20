@@ -11,7 +11,8 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-*1. Jugador no existe.
+*1. Usuario registrado en el sistema
+*2. Jugador no existe.
 |-
 !Condición Final del Éxito
 |Usuario Crea un Jugador Nuevo
@@ -30,16 +31,15 @@
 |colspan="2"|
 *1. El Usuario presiona el botón “Crear Jugador”.
 *2. El Sistema muestra la ventana de Creación de Jugador.
-*3. El Usuario introduce los datos del jugador: nombre, apellido, fecha de nacimiento, lugar de nacimiento, peso, altura, club y presiona el botón aceptar.
-*4. El Sistema guarda el nuevo jugador, fin del caso de uso.
-
+*3. El Usuario introduce los datos del jugador: nombre, apellido, fecha de nacimiento, lugar de nacimiento, peso, altura, club y presiona el botón “Aceptar”.
+*4. El Sistema guarda el nuevo jugador, el caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*3.1 El Usuario presiona el botón cancelar, el caso de uso termina.<br>
-*3.2 El formato de alguno de los datos no es correcto.<br>
-*3.2.1 Se muestra mensaje de error y se retorna al paso numero 3.<br>
+*3.1 El Usuario presiona el botón “Cancelar”, el caso de uso termina.
+*3.2 El formato de alguno de los datos no es correcto.
+*3.2.1 Se muestra mensaje de error y se retorna al paso numero 3.
 |-
 |-
 !colspan="2"|Sub-variaciones
@@ -65,36 +65,33 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#TEXTO AQUI.<br>
+*1. Usuario registrado en el sistema
+*2. El Jugador debe existir.
 |-
 !Condición Final del Éxito
-|TEXTO AQUI.
+|Usuario ve la información del Jugador
 |-
 !Condición Final de Fallo
-|TEXTO AQUI.
+|Usuario no ve la información del Jugador
 |-
 !Actor Primario
-|TEXTO AQUI.
+|Usuario
 |-
 !Disparador
-|TEXTO AQUI.
+|Presionar Botón “Ver Jugador”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# Fin del caso de uso.
+*1. El Usuario presiona el botón “Ver Jugador”.
+*2. El Sistema muestra la ventana de Detalle del Jugador.
+*3. El Usuario puede visualizar los datos del jugador: nombre, apellido, fecha de nacimiento, lugar de nacimiento, peso, altura, club y presiona el botón “Cerrar”.
+*4. El Sistema muestra la ventana anterior, el caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
+*1.1 El usuario no presiona el botón “Ver Jugador”, el caso de uso termina.
 |-
 |-
 !colspan="2"|Sub-variaciones
@@ -120,36 +117,35 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#TEXTO AQUI.<br>
+*1. Usuario registrado en el sistema
+*2. El Jugador debe existir.
 |-
 !Condición Final del Éxito
-|TEXTO AQUI.
+|Usuario modifica la información del jugador.
 |-
 !Condición Final de Fallo
-|TEXTO AQUI.
+|Usuario no modifica la información del jugador.
 |-
 !Actor Primario
-|TEXTO AQUI.
+|Usuario Administrador
 |-
 !Disparador
-|TEXTO AQUI.
+|Presionar Botón “Modificar Jugador”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# Fin del caso de uso.
+*1. El Usuario presiona el botón “Modificar Jugador”.
+*2. El Sistema muestra la ventana de Edición de Jugador.
+*3. El Usuario cambia los datos del jugador: nombre, apellido, fecha de nacimiento, lugar de nacimiento, peso, altura, club y presiona el botón “Aceptar”.
+*4. El Sistema guarda los cambios al jugador, el caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
+*3.1 El Usuario presiona el botón “Cancelar”, el caso de uso termina.
+*3.2 El formato de alguno de los datos no es correcto.
+*3.2.1 Se muestra mensaje de error y se retorna al paso numero 3.
 |-
 |-
 !colspan="2"|Sub-variaciones
@@ -175,36 +171,33 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#TEXTO AQUI.<br>
+*1. Usuario registrado en el sistema
+*2. El Jugador debe existir.
 |-
 !Condición Final del Éxito
-|TEXTO AQUI.
+|Usuario Elimina un Jugador
 |-
 !Condición Final de Fallo
-|TEXTO AQUI.
+|Usuario no Elimina un Jugador
 |-
 !Actor Primario
-|TEXTO AQUI.
+|Usuario Administrador
 |-
 !Disparador
-|TEXTO AQUI.
+|Presionar Botón “Eliminar Jugador”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# Fin del caso de uso.
+*1. El Usuario presiona el botón “Eliminar Jugador”.
+*2. El Sistema muestra ventana de Confirmación.
+*3. El Usuario presiona el botón “Aceptar”.
+*4. El Sistema elimina al jugador, el caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
+*3.1 El Usuario presiona el botón “Cancelar”, el caso de uso termina.
 |-
 |-
 !colspan="2"|Sub-variaciones
