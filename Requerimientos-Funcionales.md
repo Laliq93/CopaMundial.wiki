@@ -16,15 +16,11 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ## Módulo 2
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
-| CM_RF_02_01 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_02_02 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_02_03 | El sistema permitirá TEXTO AQUI.| Alta |
-| CM_RF_02_04 | El sistema permitirá TEXTO AQUI.| Alta | 
-| CM_RF_02_05 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_02_06 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_02_07 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_02_08 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_01_09 | TEXTO AQUI. | Alta |
+| CM_RF_02_01 | El sistema deberá permitir al usuario administrador el registro de las ciudades y lugares de interés de esta. | Alta |
+| CM_RF_02_02 | El sistema debe permitir al usuario administrador modificar las ciudades, incluyendo la gestión de los lugares de interés.	| Alta |
+| CM_RF_02_03 | El sistema debe permitir al usuario administrador agregar ó eliminar las ciudades.| Alta |
+| CM_RF_02_04 | El sistema deberá permitir consultar la lista de ciudades registradas, así como la información detallada de cada uno, incluyendo cada lugar de interés asociada a la misma.| Alta | 
+
 
 ## Módulo 3
 | Identificador | Requerimiento | Prioridad |
