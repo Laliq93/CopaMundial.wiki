@@ -87,11 +87,11 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ## Módulo 8
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
-| CM_RF_08_01 | El sistema permitirá consultar las apuestas realizadas en cualquier momento. . | Alta |
+| CM_RF_08_01 | El sistema permitirá consultar las apuestas realizadas en cualquier momento. | Alta |
 | CM_RF_08_02 | El sistema permitirá que el usuario seleccione los logros en los que desea apostar.	| Alta |
 | CM_RF_08_03 | El sistema permitirá que el usuario registre una apuesta solo antes de que comience el partido del que desea apostar.| Alta | 
-| CM_RF_08_04 | El sistema permitirá que el usuario modifique las apuestas realizadas solo antes de que comience el partido en el que genero la apuesta..| Alta |
-| CM_RF_08_05 | El sistema permitirá que el usuario elimine las apuestas realizadas solo antes de que comience el partido en el que genero la apuesta..| Alta | 
+| CM_RF_08_04 | El sistema permitirá que el usuario modifique las apuestas realizadas solo antes de que comience el partido en el que genero la apuesta.| Alta |
+| CM_RF_08_05 | El sistema permitirá que el usuario elimine las apuestas realizadas solo antes de que comience el partido en el que genero la apuesta.| Alta | 
 
 ## Módulo 9
 | Identificador | Requerimiento | Prioridad |
