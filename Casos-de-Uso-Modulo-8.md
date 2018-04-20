@@ -40,3 +40,43 @@ El usuario presiona el botón "Ver Partido".
 
 ## **4. Sub-variaciones**
 ## **5. Planificación**
+
+******************************************************************************
+
+
+## **Caso de Uso: Consultar apuestas**
+## **Código: CU_M8_02**
+
+## **1. Información Característica**
+
+## **1.1. Pre-condiciones:**
+* > 1.1.1 El usuario deberá estar registrado en la app.
+* > 1.1.2 El usuario deberá estar dentro de la app.
+* > 1.1.3 El usuario deberá estar dentro de la pestaña Apuestas.
+* > 1.1.4 El usuario deberá tener al menos una apuesta registrada en la app. 
+
+## **1.2. Condición final de éxito:**
+* > 1.2.1 Usuario consulta sus apuestas.
+
+## **1.3. Condición final de fallo:**
+* > 1.3.1 No se realiza la operación de consultar apuestas.
+
+
+## **1.4. Actor primario:**
+
+ Usuario.
+
+## **1.5. Disparador:**
+
+El usuario presiona el botón "Ver Apuestas".
+
+## **2. Escenario principal de éxito**
+* >2.1 El usuario presiona el botón "Ver Apuestas"..
+* >2.2 El sistema mostrara todas las apuestas del usuario.  _**El caso de uso termina**_.
+## **3. Extensiones**
+* >2.1 El usuario no tiene apuestas realizadas
+  * > 2.1.1 El sistema muestra en la pantalla un mensaje de “Usted no tiene ninguna apuesta realizada”.
+  * > 2.1.2 El usuario presiona el botón "Aceptar".  _**El caso de uso termina**_.
+
+## **4. Sub-variaciones**
+## **5. Planificación**
