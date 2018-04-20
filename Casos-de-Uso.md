@@ -6,6 +6,6 @@
 * [Módulo 5](https://github.com/Laliq93/CopaMundial/wiki/Casos-de-Uso-Modulo-5)
 * [Módulo 6](https://github.com/Laliq93/CopaMundial/wiki/Casos-de-Uso-Modulo-6)
 * [Módulo 7](https://github.com/Laliq93/CopaMundial/wiki/Casos-de-Uso-Modulo-7)
-* [Módulo 8]
+* [Módulo 8](https://github.com/Laliq93/CopaMundial/wiki/Casos-de-Uso-Modulo-8)
 * [Módulo 9]
 * [Módulo 10]
