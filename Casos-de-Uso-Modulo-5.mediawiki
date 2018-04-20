@@ -11,36 +11,35 @@
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-#TEXTO AQUI.<br>
+*1. Jugador no existe.
 |-
 !Condición Final del Éxito
-|TEXTO AQUI.
+|Usuario Crea un Jugador Nuevo
 |-
 !Condición Final de Fallo
-|TEXTO AQUI.
+|Usuario no Crea un Jugador Nuevo
 |-
 !Actor Primario
-|TEXTO AQUI.
+|Usuario Administrador
 |-
 !Disparador
-|TEXTO AQUI.
+|Presionar Botón “Crear Jugador”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# Fin del caso de uso.
+*1. El Usuario presiona el botón “Crear Jugador”.
+*2. El Sistema muestra la ventana de Creación de Jugador.
+*3. El Usuario introduce los datos del jugador: nombre, apellido, fecha de nacimiento, lugar de nacimiento, peso, altura, club y presiona el botón aceptar.
+*4. El Sistema guarda el nuevo jugador, fin del caso de uso.
+
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
-# TEXTO AQUI.
+*3.1 El Usuario presiona el botón cancelar, el caso de uso termina.<br>
+*3.2 El formato de alguno de los datos no es correcto.<br>
+*3.2.1 Se muestra mensaje de error y se retorna al paso numero 3.<br>
 |-
 |-
 !colspan="2"|Sub-variaciones
