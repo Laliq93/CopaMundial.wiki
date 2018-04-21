@@ -96,15 +96,12 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ## Módulo 9
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
-| CM_RF_09_01 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_09_02 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_09_03 | El sistema permitirá TEXTO AQUI.| Alta |
-| CM_RF_09_04 | El sistema permitirá TEXTO AQUI.| Alta | 
-| CM_RF_09_05 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_09_06 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_09_07 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_09_08 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_09_09 | El sistema permitirá TEXTO AQUI. | Alta |
+| CM_RF_09_01 | El sistema deberá mostrar las estadísticas correspondientes por equipo por encuentros disputados.
+ | Alta |
+| CM_RF_09_02 | El sistema será capaz de realizar predicciones a los partidos que se realizarán en el torneo.| Alta |
+| CM_RF_09_03 | El sistema deberá mostrar las estadísticas correspondientes por jugador por encuentro disputado| Alta |
+| CM_RF_09_04 | El sistema será capaz de mostrar las estadísticas correspondientes de todo el torneo.| Alta | 
+
 
 ## Módulo 10
 | Identificador | Requerimiento | Prioridad |
