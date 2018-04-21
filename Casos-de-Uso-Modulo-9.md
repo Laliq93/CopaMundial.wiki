@@ -1,4 +1,4 @@
-* * ## Modulo 1.5: Estadísticas y predicciones.   
+* * ## Modulo 1.9: Estadísticas y predicciones.   
 *** 
 ### Caso de Uso: Sistema debe mostrar estadísticas por jugador. 
 ### Código: CU_M9_01
