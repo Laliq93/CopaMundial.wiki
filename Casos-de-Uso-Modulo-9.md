@@ -94,7 +94,7 @@
 
 
 #### 3. Extensiones 
-* > 2.7 El usuario presiono el botón cancelar. El caso de uso termina.
+* > 2.7.1 El usuario presiono el botón cancelar. El caso de uso termina.
 
 #### 4. Sub-variaciones
 #### 5. Planificación 
