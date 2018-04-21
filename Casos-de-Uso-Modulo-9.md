@@ -5,7 +5,7 @@
 #### 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
-* > 1.1.1. Estar logueado.
+* > 1.1.1. el usuario debe estar logueado.
 * > 1.1.2. El jugador debe estar registrado en la base de datos.
 
 
@@ -29,11 +29,23 @@
 * >2.5. El sistema obtiene todos los datos de los partidos en los que el jugador ha estado involucrado.
 * >2.6. El sistema a través de procedimientos matemáticos de suma y promedios obtiene las estadísticas del jugador.
 * >2.7. El usuario presiona el botón “enviar”.
-* >2.8. El sistema muestra las estadísticas al usuario, el caso de uso termina.
-
+* >2.8. El sistema muestra al usuario una tabla de los diferentes partidos en los que el jugador ha participado, con las estadísticas listadas a continuación y la totalización del promedio de todos los partidos y sus cantidades: 
+* >2.8.1. Cantidad de goles anotados por partido.
+* >2.8.2. Cantidad de asistencias del jugador en el partido en cuestión.
+* >2.8.3. Cantidad de minutos por cada gol realizado en un determinado partido.
+* >2.8.4. Tiempo total de participación en el partido.
+* >2.8.5. Cantidad de remates realizados por partido.
+* >2.8.6. Cantidad de tarjetas rojas recibidas por partido.
+* >2.8.7. Cantidad de tarjetas amarillas recibidas por partido.
+* >2.8.8. Cantidad de faltas recibidas por partido.
+* >2.8.9. Cantidad de faltas cometidas por partido.
+* >2.8.10. Cantidad de goles recibidos por partido. (Únicamente para aquellos jugadores que desempeñan el papel de porteros).
+* >2.8.11. Cantidad de penaltis atajados por partido. (Únicamente para aquellos jugadores que desempeñan el papel de porteros).
+* >2.8.12. Portería imbatida en un determinado partido (Únicamente para aquellos jugadores que desempeñan el papel de porteros).
 * >El CU termina.
+
 #### 3. Extensiones 
-* >7.1.  El usuario presionó botón "Cancelar". El caso de uso termina.
+* >2.7.1.  El usuario presionó botón "Cancelar". El caso de uso termina.
 #### 4. Sub-variaciones
 #### 5. Planificación 
 ***
@@ -65,10 +77,24 @@
 * > 2.5. El sistema obtiene todos los datos de los partidos en los que el equipo ha estado involucrado.
 * > 2.6. El sistema a través de procedimientos matemáticos de suma y promedios obtiene las estadísticas del equipo.
 * > 2.7. El usuario presiona el botón “enviar”.
-* > 2.8. El sistema muestra las estadísticas al usuario, el caso de uso termina.
+* > 2.8. El sistema muestra al usuario una tabla de los diferentes partidos en los que el equipo ha participado o está participando, con las estadísticas listadas a continuación y el nombre del estadio en donde se jugó cada partido y la asistencia total de personas al encuentro: 
+* > 2.8.1 Valor porcentual de la posesión del balón por dicho equipo en un determinado partido. 
+* > 2.8.2 Rendimiento del equipo en un determinado partido evaluado en la escala del 1al 10.
+* > 2.8.3 Cantidad de tiros al arco realizados por el equipo en un partido.
+* > 2.8.4 Cantidad de saques de esquina realizados por el equipo en un partido.
+* > 2.8.5 Cantidad de tarjetas amarillas recibidas en total por un equipo en un partido.
+* > 2.8.6 Cantidad de tarjetas rojas recibidas en total por un equipo en un partido.
+* > 2.8.7 Cantidad de fueras de juego recibidas en total por un equipo en un partido.
+* > 2.8.8 Cantidad total de faltas realizadas por un equipo en un determinado partido.
+* > 2.8.9 Cantidad total de faltas recibidas por un equipo en un determinado partido.
+* > 2.8.10 Cantidad de goles anotados por un equipo en un determinado partido.
+* > 2.8.11 Cantidad de tiros fuera del arco realizados por un equipo en un partido.
+* >El CU termina.
+
+
 
 #### 3. Extensiones 
-* > 7.1 El usuario presiono el botón cancelar. El caso de uso termina.
+* > 2.7 El usuario presiono el botón cancelar. El caso de uso termina.
 
 #### 4. Sub-variaciones
 #### 5. Planificación 
@@ -135,13 +161,17 @@
 * > 2.2. El sistema muestra la ventana de predicciones.
 * > 2.3. El usuario selecciona que tipo de predicción desea ver, si es por equipo o por jugador.
 * > 2.4. El usuario selecciona la predicción que desea visualizar y presiona el botón “Enviar”.
-* > 2.5. Según la predicción seleccionada, a través de procedimientos matemáticos, el sistema carga toda la información correspondiente a esa predicción.
-* > 2.6. El sistema muestra la predicción solicitada al usuario. El caso de uso termina.
-
+* > 2.4.1 ¿Cuántos goles anotará el equipo en el siguiente partido?
+* > 2.4.2 ¿Cuántos goles anotará el jugador en el siguiente partido?
+* > 2.4.3 ¿Cuál es la probabilidad de que un jugador anote gol en el siguiente partido?
+* > 2.4.4 ¿Qué probabilidad hay que un equipo , gane , pierda o empate?
+* > 2.4.5 ¿Cuál será el performance en el siguiente partido para el jugador seleccionado?
+* > 2.5 Según la predicción seleccionada, a través de procedimientos matemáticos, el sistema carga toda la información correspondiente a esa predicción.
+* > 2.6 El sistema muestra la predicción solicitada al usuario.
 * >El CU termina.
 #### 3. Extensiones 
-* > 3.1 El usuario presiona la opción cancelar. El caso de uso termina.
-4.1 El usuario presiona la opción cancelar. El caso de uso termina.
+* > 2.3.1 El usuario presiona la opción cancelar. El caso de uso termina.
+* > 2.4.1 El usuario presiona la opción cancelar. El caso de uso termina.
 
 #### 4. Sub-variaciones
 #### 5. Planificación 
