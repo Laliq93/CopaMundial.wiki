@@ -42,7 +42,7 @@
 * 2.5 El usuario presionó el botón "Cancelar". El caso de uso termina.
 |}
 
-==='''CU_M6_02: Crear Alineación'''===
+==='''CU_M6_02: Agregar Alineación'''===
 
 {| class="wikitable"
 ! style="text-align: center; font-weight: bold;" | Caso de Uso
@@ -56,10 +56,10 @@
 * 1.1.3 Partido creado previamente.
 |-
 | style="text-align: center; font-weight: bold;" | '''1.1 Condición Final del Éxito'''
-| Se crea la alineación.
+| Se agrega la alineación.
 |-
 | style="text-align: center; font-weight: bold;" | '''1.2 Condición Final del Fallo'''
-| No se crea la alineacion.
+| No se agrega la alineación.
 |-
 | style="text-align: center; font-weight: bold;" | '''1.3 Actor Primario'''
 | Usuario.
@@ -70,12 +70,12 @@
 | colspan="2" style="text-align: center; font-weight: bold;" | '''2. Escenario Principal de Éxito'''
 |-
 | colspan="2" | 
-* 2.1 El usuario selecciona el partido y presiona el botón "Crear Alineación".
+* 2.1 El usuario selecciona el partido y presiona el botón "Agregar Alineación".
 * 2.2 El sistema muestra la lista de jugadores. 
 * 2.3 El usuario selecciona los jugadores.
-* 2.4 El sistema verifica la existencia de los jugadores.
+* 2.4 El sistema verifica la alineacion.
 * 2.5 El usuario pulsa el botón "Aceptar".
-* 2.6 El sistema crea la alineación.
+* 2.6 El sistema agrega la alineación.
 |-
 | colspan="2" style="text-align: center; font-weight: bold;" | '''3. Extensiones'''
 |-
