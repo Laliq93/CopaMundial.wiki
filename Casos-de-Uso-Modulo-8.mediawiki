@@ -183,13 +183,13 @@
 
 
 
-==='''CU_M7_04: Eliminar Logro'''===
+==='''CU_M7_04: Eliminar Apuesta'''===
 {| 
 !Caso de uso
-|Eliminar Logro
+|Eliminar Apuesta
 |- 
 !Código
-|CU_M7_04
+|CU_M8_04
 |- 
 !colspan="2"|Precondiciones
 |-
