@@ -64,15 +64,13 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ## Módulo 6
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
-| CM_RF_06_01 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_06_02 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_06_03 | El sistema permitirá TEXTO AQUI.| Alta |
-| CM_RF_06_04 | El sistema permitirá TEXTO AQUI.| Alta | 
-| CM_RF_06_05 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_06_06 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_06_07 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_06_08 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_06_09 | El sistema permitirá TEXTO AQUI. | Alta | 
+| CM_RF_06_01 | El sistema permitirá al usuario administrador la creación de un partido. | Alta |
+| CM_RF_06_02 | El sistema permitirá al usuario administrador la modificación de un partido. | Alta |
+| CM_RF_06_03 | El sistema permitirá al usuario administrador agregar la alineación a un partido.| Alta |
+| CM_RF_06_04 | El sistema permitirá al usuario administrador modificar la alineación de un partido.| Alta | 
+| CM_RF_06_05 | El sistema permitirá al usuario administrador la cancelcion de un partido. | Alta |
+| CM_RF_06_06 | El sistema permitirá consultar una lista de partidos. | Alta |
+| CM_RF_06_07 | El sistema permitirá consultar los detalles de un partido. | Alta |
 
 ## Módulo 7
 | Identificador | Requerimiento | Prioridad |
