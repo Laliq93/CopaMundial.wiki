@@ -1,0 +1,246 @@
+=='''Modulo 1.8: Gestión de Apuestas.'''==
+
+==='''CU_M8_01: Crear Apuesta'''===
+{| 
+!Caso de uso
+|Crear Apuesta
+|- 
+!Código
+|CU_M8_01
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# El usuario deberá estar registrado en la app.
+# El usuario deberá estar dentro de la app.
+# El usuario deberá estar dentro de la pestaña Apuestas.
+|-
+!Condición Final del Éxito
+|Usuario crea una nueva apuesta.
+|-
+!Condición Final de Fallo
+|No se realiza la operación de crear apuesta.
+|-
+!Actor Primario
+|Usuario.
+|-
+!Disparador
+|El usuario presiona el botón "Ver Partido".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona el botón "Ver Partido".
+# El sistema direcciona al usuario a la ventana de "Ver Partido" y muestra los logros del partido seleccionado.
+# El usuario selecciona los logros que desea apostar.
+# El usuario presiona el botón "Apostar".
+# El sistema mostrara un mensaje en la pantalla de “¿está seguro que desea realizar esta apuesta?”.
+# El usuario presiona el botón “aceptar”.
+# El sistema registra una nueva apuesta. El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+3.1 El usuario no selecciona ningún logro.<br>
+  3.1.1 El sistema muestra en la pantalla un mensaje de “No ha seleccionado ningún logro para esta apuesta, debe seleccionar al menos un logro”. Se regresa al paso 2.<br>
+6.1 El usuario selecciona el botón “cancelar”. Se regresa al paso 2.<br>
+
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 24/04/2018
+|}
+
+
+
+
+==='''CU_M8_02: Consultar apuestas'''===
+{| 
+!Caso de uso
+|Consultar apuestas
+|- 
+!Código
+|CU_M8_02
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# El usuario deberá estar registrado en la app.
+# El usuario deberá estar dentro de la app.
+# El usuario deberá estar dentro de la pestaña Apuestas.
+# El usuario deberá tener al menos una apuesta registrada en la app. 
+|-
+!Condición Final del Éxito
+|Usuario consulta una apuesta.
+|-
+!Condición Final de Fallo
+|No se realiza la operación de consultar apuesta.
+|-
+!Actor Primario
+|Usuario.
+|-
+!Disparador
+|El usuario presiona el botón "Ver Apuestas".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona el botón "Ver Apuestas".
+# El sistema mostrara todas las apuestas del usuario. El caso de uso termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1.1 El usuario no tiene apuestas realizadas<br>
+  1.1.1 El sistema muestra en la pantalla un mensaje de “Usted no tiene ninguna apuesta realizada”.<br>
+  1.1.2 El usuario presiona el botón "Aceptar". El caso de uso termina.<br>
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 24/04/2018
+|}
+
+
+==='''CU_M8_03: Modificar Apuesta'''===
+{| 
+!Caso de uso
+|Modificar Apuesta
+|- 
+!Código
+|CU_M8_03
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# El usuario deberá estar registrado en la app.
+# El usuario deberá estar dentro de la app.
+# El usuario deberá estar dentro de la pestaña Apuestas.
+# El usuario deberá tener al menos una apuesta registrada en la app. 
+|-
+!Condición Final del Éxito
+|Usuario modifica una apuesta existente.
+|-
+!Condición Final de Fallo
+|No se realiza la operación de modificar apuesta.
+|-
+!Actor Primario
+|Usuario.
+|-
+!Disparador
+|El usuario presiona el botón "Modificar" en la apuesta creada que desea modificar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona el botón "Modificar" en la apuesta creada que desea modificar.
+# El sistema valida que el partido no haya comenzado y muestra la ventana con los datos de la apuesta seleccionada.
+# El usuario seleccionara nuevamente los logros que de desea apostar para dicho partido 
+# El usuario presiona el botón "Guardar".
+# El sistema mostrara un mensaje en la pantalla de “¿está seguro que desea guardar los cambios?”.
+# El usuario presiona el botón “aceptar”.
+# El sistema guarda los cambios de la apuesta. El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2.2 El partido ya comenzó.<br>
+  2.2.1 El sistema muestra en la pantalla un mensaje de “Este partido ya ha iniciado, no se puede modificar la apuesta”. El caso de uso termina.<br>
+2.4 El usuario no selecciona ningún logro.<br>
+  2.4.1 El sistema muestra en la pantalla un mensaje de “No ha seleccionado ningún logro para esta apuesta, debe seleccionar al menos un logro”. Se regresa al paso 3.<br>
+2.6 El usuario selecciona el botón “cancelar”. Se regresa al paso 3.<br>
+
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 24/04/2018
+|}
+
+
+
+==='''CU_M7_04: Eliminar Logro'''===
+{| 
+!Caso de uso
+|Eliminar Logro
+|- 
+!Código
+|CU_M7_04
+|- 
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#El usuario deberá estar registrado en la app.
+#El usuario deberá estar dentro de la app.
+#El usuario deberá tener al menos una apuesta registrada en la app.
+#El partido del cual se hizo la apuesta no debe haber comenzado.
+
+|-
+!Condición Final del Éxito
+|Usuario elimina un apuesta.
+|-
+!Condición Final de Fallo
+|No se realiza la operación de eliminar apuesta.
+|-
+!Actor Primario
+|Usuario .
+|-
+!Disparador
+|El usuario presiona el botón "Eliminar" en la apuesta creada que desea eliminar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona el botón "Eliminar" en la apuesta creada que desea eliminar.
+# El sistema valida que el partido no haya comenzado.
+# El sistema mostrara un mensaje en la pantalla de “¿está seguro que desea eliminar esta apuesta?”.
+# El usuario presiona el botón “aceptar”.
+# El sistema elimina la apuesta. El caso de uso termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2. El usuario presiona el botón "Cancelar", el caso de uso termina. <br>
+   2.1	El sistema muestra en la pantalla un mensaje de error “Este partido ya está en curso, no puede eliminar”. El caso de uso termina. <br>
+4.1	El usuario selecciona el botón “cancelar”. El caso de uso termina.  
+
+|-
+|-
+!colspan="2"|Sub-variaciones
+|-
+|colspan="2"|
+# CU_M7_02
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 24/04/2018
+|}
+
+
