@@ -1,4 +1,4 @@
-1. Caso de Uso: Actualizar información personal  Código: CU_M10_01
+Caso de Uso: Actualizar información personal  Código: CU_M10_01
 1. Información Característica
    1.1. Pre-condiciones:
 
