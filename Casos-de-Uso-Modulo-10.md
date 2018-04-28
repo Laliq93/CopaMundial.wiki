@@ -35,8 +35,7 @@ Caso de Uso: Actualizar información personal  Código: CU_M10_01
 
    2.5. El usuario cambia los atributos deseados y presiona aceptar.
 
-   2.6. El sistema valida que los campos tengan el formato correcto y que no estén vacíos en el caso de ser           
-        obligatorios.
+   2.6. El sistema valida que los campos tengan el formato correcto y que no estén vacíos en el caso de ser obligatorios.
      
    El Caso de uso termina.
 
@@ -110,8 +109,7 @@ El Caso de uso termina.
 
    2.7.2. La contraseña en el campo "contraseña anterior" no coincide con la del usuario.
 
-   2.7.2.1 Se cierra la sesión y se envía un correo de advertencia de intento fallido de cambio de contraseña a la 
-           dirección de correo del usuario.
+   2.7.2.1 Se cierra la sesión y se envía un correo de advertencia de intento fallido de cambio de contraseña a la dirección de correo del usuario.
 
 4. Sub-variaciones
 5. Planificación
