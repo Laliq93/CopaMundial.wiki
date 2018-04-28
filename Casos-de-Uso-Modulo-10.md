@@ -53,7 +53,7 @@ Caso de Uso: Actualizar información personal  Código: CU_M10_01
 
 -----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0
 
-Caso de Uso: Actualizar Constrasea Código: CU_M10_02
+Caso de Uso: Actualizar Constraseña Código: CU_M10_02
 1. Información Característica
 
    1.1. Pre-condiciones:
