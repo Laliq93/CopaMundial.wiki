@@ -64,11 +64,11 @@ Caso de Uso: Actualizar Constraseña Código: CU_M10_02
 
    1.2. Condición final de éxito:
 
-     El usuario actualiza su información personal.
+     El usuario actualiza su contraseña.
 
    1.3. Condición final de fallo:
 
-     El usuario no puede actualizar su información personal.
+     El usuario no puede actualizar su contraseña.
 
    1.4. Actor primario:
 
