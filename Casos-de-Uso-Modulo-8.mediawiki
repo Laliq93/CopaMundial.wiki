@@ -34,8 +34,8 @@
 # El sistema direcciona al usuario a la ventana de "Ver Partido" y muestra los logros del partido seleccionado.
 # El usuario selecciona los logros que desea apostar.
 # El usuario presiona el botón "Apostar".
-# El sistema mostrara un mensaje en la pantalla de “¿está seguro que desea realizar esta apuesta?”.
-# El usuario presiona el botón “aceptar”.
+# El sistema mostrara un mensaje en la pantalla de “¿Está seguro que desea apostar estos logros?”.
+# El usuario presiona el botón “SÍ”.
 # El sistema registra una nueva apuesta. El caso de uso termina.
 
 |-
@@ -45,7 +45,7 @@
 3.1 El usuario no selecciona ningún logro.<br>
   3.1.1 El sistema muestra en la pantalla un mensaje de “No ha seleccionado ningún logro para esta apuesta, debe <br>
 seleccionar al menos un logro”. Se regresa al paso 2.<br>
-6.1 El usuario selecciona el botón “cancelar”. Se regresa al paso 2.<br>
+6.1 El usuario selecciona el botón “NO”. Se regresa al paso 2.<br>
 
 |-
 |-
