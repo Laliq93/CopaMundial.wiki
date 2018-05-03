@@ -154,8 +154,8 @@ seleccionar al menos un logro”. Se regresa al paso 2.<br>
 # El sistema valida que el partido no haya comenzado y muestra la ventana con los datos de la apuesta seleccionada.
 # El usuario seleccionara nuevamente los logros que de desea apostar para dicho partido 
 # El usuario presiona el botón "Guardar".
-# El sistema mostrara un mensaje en la pantalla de “¿está seguro que desea guardar los cambios?”.
-# El usuario presiona el botón “aceptar”.
+# El sistema mostrara un mensaje en la pantalla de “¿Desea guardar los cambios en esta apuesta?”.
+# El usuario presiona el botón “Sí”.
 # El sistema guarda los cambios de la apuesta. El caso de uso termina.
 
 |-
@@ -166,7 +166,8 @@ seleccionar al menos un logro”. Se regresa al paso 2.<br>
   2.2.1 El sistema muestra en la pantalla un mensaje de “Este partido ya ha iniciado, no se puede modificar la apuesta”. El caso de uso termina.<br>
 2.4 El usuario no selecciona ningún logro.<br>
   2.4.1 El sistema muestra en la pantalla un mensaje de “No ha seleccionado ningún logro para esta apuesta, debe seleccionar al menos un logro”. Se regresa al paso 3.<br>
-2.6 El usuario selecciona el botón “cancelar”. Se regresa al paso 3.<br>
+2.6 El usuario selecciona el botón “Cancelar”. Se regresa al paso 1.<br>
+  2.6.1 El usuario selecciona el botón "No". Se regresa al paso 3. <br> 
 
 |-
 |-
