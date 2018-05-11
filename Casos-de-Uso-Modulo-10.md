@@ -5,8 +5,6 @@ Caso de Uso: Actualizar información personal  Código: CU_M10_01
 
       1.1.1. El usuario debe haber ingresado al sistema.
 
-      1.1.2. El usuario debe estar en la pantalla de perfil.
-
    1.2. Condición final de éxito:
 
      El usuario actualiza su información personal.
@@ -21,31 +19,29 @@ Caso de Uso: Actualizar información personal  Código: CU_M10_01
 
    1.5. Disparador:
 
-     Presionar botón "Configuración(identificado con el símbolo de un engranaje)".
+     El usuario selecciona la opción configuración.
 
 2. Escenario principal de éxito
 
-   2.1. El usuario presiona el botón opciones.
+   2.1. El usuario selecciona la opción configuración.
 
-   2.2. El sistema muestra una lista de opciones disponibles.
+   2.2. El sistema muestra la ventana de configuración de perfil.
 
-   2.3. El usuario selecciona la opción configuración.
+   2.3. El usuario cambia los atributos deseados y presiona aceptar.
 
-   2.4. El sistema muestra la ventana de configuración de perfil.
-
-   2.5. El usuario cambia los atributos deseados y presiona aceptar.
-
-   2.6. El sistema valida que los campos tengan el formato correcto y que no estén vacíos en el caso de ser obligatorios.
+   2.4. El sistema valida que los campos tengan el formato correcto y que no estén vacíos en el caso de ser obligatorios.
      
    El Caso de uso termina.
 
 3. Extensiones
    
-2.5. El usuario presiona el botón "Cancelar". El caso de uso termina.
+2.3. El usuario presiona el botón "Cancelar". El caso de uso termina.
 
-2.6. Algún campo no tiene el formato necesario o algún campo obligatorio esta vacío.
+2.3.1 El sistema muestra la pantalla de inicio.
 
-2.6.1 Se muestra mensaje de error y se retorna al paso 2.5.
+2.4. El usuario ingresa algún campo que no tiene el formato necesario o algún campo obligatorio esta vacío.
+
+2.4.1 Se muestra mensaje de error y se retorna al paso 2.5.
 
 4. Sub-variaciones
 5. Planificación
@@ -60,7 +56,7 @@ Caso de Uso: Actualizar Contraseña Código: CU_M10_02
 
      1.1.1. El usuario debe haber ingresado al sistema.
 
-     1.1.2. El usuario debe estar en la pantalla de perfil.
+     1.1.2. El usuario debe estar en la pantalla de opciones de seguridad
 
    1.2. Condición final de éxito:
 
@@ -76,41 +72,33 @@ Caso de Uso: Actualizar Contraseña Código: CU_M10_02
 
    1.5. Disparador:
 
-     Presionar botón "Cambiar contraseña".
+     El usuario presiona el botón "Cambiar contraseña".
 
 2. Escenario principal de éxito
 
-   2.1. El usuario presiona el botón opciones.
+   2.1. El usuario presiona el botón "Cambiar contraseña".
 
-   2.2. El sistema muestra una lista de opciones disponibles.
-
-   2.3. El usuario selecciona la opción Seguridad.
-
-   2.4. El sistema muestra la ventana de Configuración de seguridad.
-
-   2.5. El usuario elige la opción cambiar contraseña.
-
-   2.6. El sistema muestra una ventana solicitando la nueva contraseña y una verificación de la anterior
+   2.2. El sistema muestra una ventana solicitando la nueva contraseña y una verificación de la anterior
      
-   2.7. El usuario introduce las contraseñas solicitadas y presiona el botón "cambiar contraseña"
+   2.3. El usuario introduce las contraseñas solicitadas y presiona el botón "actualizar contraseña"
 
-   2.8. El sistema valida que la contraseña sea correcta y que la nueva contraseña tenga el formato requerido.
+   2.4. El sistema valida que la contraseña sea correcta y que la nueva contraseña tenga el formato requerido. 
 
 El Caso de uso termina.
 
 3. Extensiones
    
-   2.5. El usuario presionó botón "Atrás". El caso de uso termina.
+   2.3.1 El usuario presiona botón "Cancelar". El caso de uso termina.
+   
+   2.3.1.1 El sistema muestra la pantalla de "Opciones de seguridad".
 
-   2.7.1. El usuario presiona el botón "Cancelar". El caso de uso termina.
+   2.3.2. El usuario ingresa algún campo que no cumple con el formato requerido.
 
-   2.7.2. Algún campo no tiene el formato necesario.
+   2.3.2.1. El sistema muestra un mensaje de error. Se retorna al paso 2.2
 
-   2.7.2.1. Se muestra mensaje de error y se retorna al paso 2.6.
+   2.3.3. El usuario ingresa la contraseña en el campo "contraseña anterior" la cual no coincide con la actual.
 
-   2.7.3. La contraseña en el campo "contraseña anterior" no coincide con la del usuario.
-
-   2.7.3.1. Se cierra la sesión y se envía un correo de advertencia de intento fallido de cambio de contraseña a la dirección de correo del usuario.
+   2.3.3.1. El sistema cierra la sesión del usuario y envía un correo de advertencia de intento fallido de cambio de contraseña a la dirección de correo del usuario.
 
 4. Sub-variaciones
 5. Planificación
