@@ -54,5 +54,4 @@ El sistema COPA MUNDIAL posee un módulo para la gestión de apuestas el cual le
 
 ## **Módulo para la gestión de usuario y configuración**
 
-![En construccion :D](http://cortinasmagaly.esy.es/wp-content/uploads/2015/07/enConstruccion.png)
-(En construcción :D)
+El sistema COPA MUNDIAL posee un modulo que permite configurar los atributos del usuario(nombre, apellido, fecha de nacimiento, genero, correo electrónico, contraseña, foto de perfil), permite a un usuario desactivar su cuenta, cambiar sus equipos y jugadores favoritos. Tambien permite al usuario cambiar opciones de accesibilidad del sistema como el idioma, permite la creación de usuarios administradores que pueden crear otros usuarios administradores y desactivar cuentas de usuarios.
