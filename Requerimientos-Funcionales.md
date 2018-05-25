@@ -103,12 +103,8 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ## Módulo 10
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
-| CM_RF_10_01 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_10_02 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_10_03 | El sistema permitirá TEXTO AQUI.| Alta |
-| CM_RF_10_04 | El sistema permitirá TEXTO AQUI.| Alta | 
-| CM_RF_10_05 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_10_06 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_10_07 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_10_08 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_10_09 | El sistema permitirá TEXTO AQUI. | Alta |
+| CM_RF_10_01 | El sistema permitirá la configuración de los atributos del usuario. | Alta |
+| CM_RF_10_02 | El sistema permitirá la creación de usuarios de tipo administrador	| Alta |
+| CM_RF_10_03 | El sistema permitirá cambiar el idioma de la pagina.| Alta |
+| CM_RF_10_04 | El sistema permitirá seleccionar jugadores y equipos favoritos.| Alta | 
+| CM_RF_10_05 | El sistema permitirá la desactivación de su cuenta por parte del usuario o de varias cuentas de usuario por parte de un usuario administrador.	| Alta |
