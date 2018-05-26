@@ -12,8 +12,8 @@ El usuario administrador es capaz de crear otros administradores y desactivar o 
 
 El usuario en cambio, posee un conjunto de atributos que puede personalizar, para el entendimiento de este documento se clasificaron dichos atributos en 3 categorías.
 
-*Personales: estos atributos contienen la información del usuario y el usuario puede cambiarlos siguiendo un formato brindado por el sistema.
+* Personales: estos atributos contienen la información del usuario y el usuario puede cambiarlos siguiendo un formato brindado por el sistema.
 
-*Accesibilidad(idioma): A pesar de no ser un atributo propio del usuario, es una preferencia que el mismo puede cambiar en cualquier momento seleccionando entre una lista de lenguajes soportados por la solución.
+* Accesibilidad(idioma): A pesar de no ser un atributo propio del usuario, es una preferencia que el mismo puede cambiar en cualquier momento seleccionando entre una lista de lenguajes soportados por la solución.
 
-*Seguridad: son los atributos del usuario que le permiten ingresar al sistema, por ende, se debe autenticar al usuario antes de realizar un cambio en alguno de estos. los atributos que pertenecen a esta categoría son la contraseña de acceso, el correo electrónico y el estado de la cuenta el cual le permite entrar o no al sistema(activo e inactivo)
+* Seguridad: son los atributos del usuario que le permiten ingresar al sistema, por ende, se debe autenticar al usuario antes de realizar un cambio en alguno de estos. los atributos que pertenecen a esta categoría son la contraseña de acceso, el correo electrónico y el estado de la cuenta el cual le permite entrar o no al sistema(activo e inactivo)
