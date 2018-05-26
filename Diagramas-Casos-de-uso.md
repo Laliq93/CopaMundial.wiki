@@ -1,10 +1,10 @@
-* Diagramas modulo 01
-* Diagramas modulo 02
-* Diagramas modulo 03
-* Diagramas modulo 04
-* Diagramas modulo 05
-* Diagramas modulo 06
-* Diagramas modulo 07
-* Diagramas modulo 08
-* Diagramas modulo 09
-* Diagramas modulo 10
+* Diagramas CU modulo 01
+* Diagramas CU modulo 02
+* Diagramas CU modulo 03
+* Diagramas CU modulo 04
+* Diagramas CU modulo 05
+* Diagramas CU modulo 06
+* Diagramas CU modulo 07
+* Diagramas CU modulo 08
+* Diagramas CU modulo 09
+* Diagramas CU modulo 10
