@@ -22,7 +22,7 @@
 
 * Anexos:
    + [Casos de Uso](https://github.com/Laliq93/Desarrollo2018/wiki/Casos-de-Uso)
-   + [Diagramas de Casos de Uso]
+   + [Diagramas de Casos de Uso](https://github.com/Laliq93/CopaMundial/wiki/Diagramas-Casos-de-uso)
    + [Diagramas de Secuencia]
    + [Modelo Entidad-Relación]
    + [Diagrama de Clases - Entrega 2]
