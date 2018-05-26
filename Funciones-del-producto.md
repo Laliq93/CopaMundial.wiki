@@ -12,7 +12,7 @@ El usuario administrador es capaz de crear otros administradores y desactivar o 
 
 El usuario en cambio, posee un conjunto de atributos que puede personalizar, para el entendimiento de este documento se clasificaron dichos atributos en 3 categorías.
 
-* Personales: estos atributos contienen la información del usuario y el usuario puede cambiarlos siguiendo un formato brindado por el sistema.
+* Personales: estos atributos contienen la información del usuario y el usuario puede cambiarlos siguiendo un formato brindado por el sistema, ademas, el sistemas debe permitir al usuario seleccionar un equipo y una lista de jugadores como sus favoritos.
 
 * Accesibilidad(idioma): A pesar de no ser un atributo propio del usuario, es una preferencia que el mismo puede cambiar en cualquier momento seleccionando entre una lista de lenguajes soportados por la solución.
 
