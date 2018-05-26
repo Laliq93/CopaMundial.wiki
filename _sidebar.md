@@ -9,7 +9,7 @@
 
 * Descripción general:
    + [Perspectiva del producto](https://github.com/Laliq93/CopaMundial/wiki/Perspectiva-del-producto)
-   + [Funciones del producto]
+   + [Funciones del producto](https://github.com/Laliq93/CopaMundial/wiki/Funciones-del-producto)
    + [Características de los usuarios](https://github.com/Laliq93/CopaMundial/wiki/Caracter%C3%ADsticas-de-los-usuarios)
    + [Suposiciones y Dependencias]
 
