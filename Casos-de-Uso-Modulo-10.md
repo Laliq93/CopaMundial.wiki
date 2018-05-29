@@ -14,7 +14,6 @@ Caso de uso: Configurar Perfil, Código: CU-M10-01
  Usuario.
 1.5. Disparador:
  Presionar botón configuración.
-
 2. Escenario principal de éxito:
 2.1. El usuario presiona el botón configuración.
 2.2. El sistema muestra una ventana con los campos a editar
@@ -37,78 +36,74 @@ Gestionar Jugadores Favoritos.
 
 Caso de uso: Cambiar Idioma, Código: CU-M10-02
 
-Información Característica:
-Pre-Condiciones:
-El usuario debe haber iniciado sesión.
-Condición final de éxito:
-		El usuario cambia el idioma de la página.
-Condición final de fallo:
-El usuario no puede cambiar el idioma de la página.
-Actor primario:
+1. Información Característica:
+1.1. Pre-Condiciones:
+        El usuario debe haber iniciado sesión.
+1.2. Condición final de éxito:
+	El usuario cambia el idioma de la página.
+1.3. Condición final de fallo:
+        El usuario no puede cambiar el idioma de la página.
+1.4. Actor primario:
 	Usuario.
-Disparador:
-El usuario presiona el botón “Idiomas”.
-
-
-Escenario principal de éxito:
-El usuario presiona el botón idiomas
-El sistema muestra la línea de idiomas disponibles.
-El usuario selecciona un idioma de la lista.
-El sistema muestra un mensaje de confirmación
-El usuario presiona aceptar.
-El sistema cambia el idioma.
+1.5. Disparador:
+        El usuario presiona el botón “Idiomas”.
+2. Escenario principal de éxito:
+2.1. El usuario presiona el botón idiomas
+2.2. El sistema muestra la línea de idiomas disponibles.
+2.3. El usuario selecciona un idioma de la lista.
+2.4. El sistema muestra un mensaje de confirmación
+2.5. El usuario presiona aceptar.
+2.6. El sistema cambia el idioma.
 	El caso de uso termina.
 
 Caso de uso: Cambiar Contraseña, Código: CU-M10-03
 
-Información Característica:
-Pre-Condiciones:
-El usuario debe haber iniciado sesión.
-El usuario debe Estar en la pantalla de perfil.
-El usuario presiona el botón de seguridad.
-Condición final de éxito:
+1. Información Característica:
+1.1. Pre-Condiciones:
+        El usuario debe haber iniciado sesión.
+1.2. El usuario debe Estar en la pantalla de perfil.
+        El usuario presiona el botón de seguridad.
+1.3. Condición final de éxito:
 	El usuario cambia su contraseña.
-Condición final de fallo:
+1.4. Condición final de fallo:
 	El usuario no puede cambiar su contraseña.
-Actor primario:
-Usuario.
-Disparador:
+1.5. Actor primario:
+        Usuario.
+1.6. Disparador:
 	El usuario presiona el botón cambiar contraseña.
-Escenario principal de éxito:
-El usuario presiona el botón cambiar contraseña.
-El sistema muestra la ventana de cambio de contraseña
-El usuario ingresa la nueva contraseña, la contraseña a cambiar y presiona aceptar.
-El sistema valida que la contraseña a cambiar sea correcta, que la nueva contraseña tenga el formato requerido y muestra un mensaje de éxito.
-	El caso de uso termina.
-		
-Extensiones:
+2. Escenario principal de éxito:
+2.1. El usuario presiona el botón cambiar contraseña.
+2.2. El sistema muestra la ventana de cambio de contraseña
+2.3. El usuario ingresa la nueva contraseña, la contraseña a cambiar y presiona aceptar.
+2.4. El sistema valida que la contraseña a cambiar sea correcta, que la nueva contraseña tenga el formato requerido y muestra un mensaje de éxito.
+	El caso de uso termina.		
+3. Extensiones:
 2.3	El usuario presiona el botón cancelar(el caso de uso termina)
 2.4.1.	La nueva contraseña no tiene el formato requerido(Se muestra un mensaje de error y se devuelve al paso 2.3)
-2.4.2. La contraseña a cambiar es incorrecta(se muestra un mensaje de error y se cierra la sesión del usuario, el caso de uso termina).
+2.4.2.  La contraseña a cambiar es incorrecta(se muestra un mensaje de error y se cierra la sesión del usuario, el caso de uso termina).
 
 
 Caso de uso: Cambiar Correo, Código: CU-M10-04
 
-Información Característica:
-Pre-Condiciones:
-El usuario debe haber iniciado sesión.
-El usuario debe Estar en la pantalla de perfil.
-el usuario presiona el botón de seguridad.
-Condición final de éxito:
+1. Información Característica:
+1.1. Pre-Condiciones:
+1.1.1. El usuario debe haber iniciado sesión.
+1.1.2. El usuario presiona el botón de seguridad.
+1.2. Condición final de éxito:
 	El usuario cambia su dirección de correo electrónico.
-Condición final de fallo:
+1.3. Condición final de fallo:
 	El usuario no puede cambiar su dirección de correo electrónico.
-Actor primario:
+1.4. Actor primario:
 	Usuario.
-Disparador:
+1.5. Disparador:
 	El usuario presiona el botón “Cambiar Correo”.
-Escenario principal de éxito:
-El usuario presiona el botón “cambiar correo”
-El sistema muestra la ventana de cambio de correo.
-El usuario introduce su contraseña, el nuevo correo y presiona aceptar
-El sistema valida que la contraseña sea correcta, que el correo tenga el formato requerido y muestra un mensaje de éxito.
+2. Escenario principal de éxito:
+2.1. El usuario presiona el botón “cambiar correo”
+2.2. El sistema muestra la ventana de cambio de correo.
+2.3. El usuario introduce su contraseña, el nuevo correo y presiona aceptar
+2.4. El sistema valida que la contraseña sea correcta, que el correo tenga el formato requerido y muestra un mensaje de éxito.
 	El caso de uso termina.
-Extensiones:
+3. Extensiones:
 2.3. 	El usuario presiona cancelar, el caso de uso termina.
 2.4.1.	La contraseña es incorrecta(se muestra un mensaje de error y se cierra la sesión del usuario, el caso de uso termina)
 2.4.2. El correo no tiene el formato requerido(se muestra un mensaje de error y se va al paso 2.3).
@@ -118,53 +113,55 @@ Extensiones:
 
 Caso de uso: Desactivar Cuenta Propia, Código: CU-M10-05
 
-Información Característica:
-Pre-Condiciones:
-El usuario debe haber iniciado sesión.
-El usuario debe Estar en la pantalla de perfil.
-El usuario debe presionar el botón “seguridad”
-Condición final de éxito:
+1. Información Característica:
+1.1. Pre-Condiciones:
+1.1.1. El usuario debe haber iniciado sesión.
+1.1.2. El usuario debe presionar el botón “seguridad”
+1.2. Condición final de éxito:
 	La cuenta del usuario cambia su estado a “desactivada”
-Condición final de fallo:
+1.3. Condición final de fallo:
 	El usuario no puede desactivar su cuenta.
-Actor primario:
+1.4. Actor primario:
 	Usuario
-Disparador:
-El usuario presiona el botón “desactivar cuenta”
-
-
-Escenario principal de éxito:
-El usuario presiona el botón desactivar cuenta.
-El sistema muestra un mensaje de diálogo solicitando la contraseña del usuario
-El usuario ingresa la contraseña y presiona aceptar
-El sistema valida la contraseña y muestra un mensaje de verificación.
-El usuario nuevamente presiona aceptar.
-El sistema desactiva la cuenta del usuario, muestra un mensaje de éxito y cierra la sesion activa. 
-El caso de uso termina.
+1.5. Disparador:
+        El usuario presiona el botón “desactivar cuenta”
+2. Escenario principal de éxito:
+2.1. El usuario presiona el botón desactivar cuenta.
+2.2. El sistema muestra un mensaje de diálogo solicitando la contraseña del usuario
+2.3. El usuario ingresa la contraseña y presiona aceptar
+2.4. El sistema valida la contraseña y muestra un mensaje de verificación.
+2.5. El usuario nuevamente presiona aceptar.
+2.6. El sistema desactiva la cuenta del usuario, muestra un mensaje de éxito y cierra la sesion activa. 
+        El caso de uso termina.
 Extensiones:
-	2.3,2.5. El usuario presiona cancelar(el caso de uso termina).
-2.4. 	La contraseña es incorrecta(el sistema muestra un mensaje de error y                se cierra la sesión del usuario).
+2.3,2.5. El usuario presiona cancelar(el caso de uso termina).
+2.4. La contraseña es incorrecta(el sistema muestra un mensaje de error y se cierra la sesión del usuario).
 
 
 
 
 Caso de uso: Crear Usuario Administrador, Código: CU-M10-06
 
-Información Característica:
-Pre-Condiciones:
-El usuario debe haber iniciado sesión.
-El usuario debe Estar en la pantalla de perfil.
+1.Información Característica:
+1.1. Pre-Condiciones:
+1.1.1. El usuario administrador debe haber ingresado al sistema
+1.1.2. El usuario administrador debe presionar el botón "Gestionar Usuarios"
 Condición final de éxito:
+       El administrador crea un nuevo usuario administrador.
 Condición final de fallo:
+       No es posible crear un nuevo administrador.
 Actor primario:
+       Usuario.
 Disparador:
-
-
-Escenario principal de éxito:
-Extensiones:
-Sub-Variaciones:
-Planificación:
-
+       El usuario presiona el botón "Crear nuevo usuario administrador". 
+2. Escenario principal de éxito:
+2.1. El usuario presiona el botón "Crear nuevo usuario administrador". 
+2.2. El sistema muestra la ventana de creación de usuario administrador.
+2.3. El usuario ingresa los datos de la nueva cuenta y presiona aceptar.
+2.4. El sistema valida que los datos tengan el formato requerido, que no estén en uso en caso de ser únicos (correo electrónico) y crea la cuenta
+      El caso de uso termina.
+3. Extensiones:
+2.4. Alguno de los campos ingresados tiene un error de formato o el correo esta repetido, se devuelve al paso 2.3
 
 
 
