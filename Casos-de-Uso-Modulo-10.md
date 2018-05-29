@@ -1,247 +1,245 @@
-Caso de Uso: Actualizar información personal  Código: CU_M10_01
-1. Información Característica
+CASOS DE USO	
+
+Caso de uso: Configurar Perfil, Código: CU-M10-01
+
+1.Información Característica:
+1.1. Pre-Condiciones:
+1.1.1 El usuario debe haber iniciado sesión.
+1.2.1 El usuario debe Estar en la pantalla de perfil.
+1.2. Condición final de éxito:
+ El usuario edita su perfil.
+1.3. Condición final de fallo:
+ El usuario no es capaz de editar su perfil.
+1.4. Actor primario:
+ Usuario.
+1.5. Disparador:
+ Presionar botón configuración.
+
+2. Escenario principal de éxito:
+2.1. El usuario presiona el botón configuración.
+2.2. El sistema muestra una ventana con los campos a editar
+2.3. El usuario modifica los campos deseados y presiona aceptar
+2.4. El sistema valida que los campos tengan el formato correcto, que no estén vacíos en el caso de ser obligatorios y muestra un mensaje de éxito.
+		El caso de uso termina.
+3. Extensiones:
+2.3. El usuario presiona el botón cancelar(el caso de uso termina).
+2.4. Alguno de los campos no tienen el formato correcto o está vacío un campo obligatorio(se muestra un mensaje de error y se retorna al paso 2.3).
+4. Sub-Variaciones:
+Gestionar Equipo Favorito.
+Gestionar Jugadores Favoritos.
+
+
+
+
+
+
+
+
+Caso de uso: Cambiar Idioma, Código: CU-M10-02
+
+Información Característica:
+Pre-Condiciones:
+El usuario debe haber iniciado sesión.
+Condición final de éxito:
+		El usuario cambia el idioma de la página.
+Condición final de fallo:
+El usuario no puede cambiar el idioma de la página.
+Actor primario:
+	Usuario.
+Disparador:
+El usuario presiona el botón “Idiomas”.
+
+
+Escenario principal de éxito:
+El usuario presiona el botón idiomas
+El sistema muestra la línea de idiomas disponibles.
+El usuario selecciona un idioma de la lista.
+El sistema muestra un mensaje de confirmación
+El usuario presiona aceptar.
+El sistema cambia el idioma.
+	El caso de uso termina.
+
+Caso de uso: Cambiar Contraseña, Código: CU-M10-03
+
+Información Característica:
+Pre-Condiciones:
+El usuario debe haber iniciado sesión.
+El usuario debe Estar en la pantalla de perfil.
+El usuario presiona el botón de seguridad.
+Condición final de éxito:
+	El usuario cambia su contraseña.
+Condición final de fallo:
+	El usuario no puede cambiar su contraseña.
+Actor primario:
+Usuario.
+Disparador:
+	El usuario presiona el botón cambiar contraseña.
+Escenario principal de éxito:
+El usuario presiona el botón cambiar contraseña.
+El sistema muestra la ventana de cambio de contraseña
+El usuario ingresa la nueva contraseña, la contraseña a cambiar y presiona aceptar.
+El sistema valida que la contraseña a cambiar sea correcta, que la nueva contraseña tenga el formato requerido y muestra un mensaje de éxito.
+	El caso de uso termina.
+		
+Extensiones:
+2.3	El usuario presiona el botón cancelar(el caso de uso termina)
+2.4.1.	La nueva contraseña no tiene el formato requerido(Se muestra un mensaje de error y se devuelve al paso 2.3)
+2.4.2. La contraseña a cambiar es incorrecta(se muestra un mensaje de error y se cierra la sesión del usuario, el caso de uso termina).
+
+
+Caso de uso: Cambiar Correo, Código: CU-M10-04
+
+Información Característica:
+Pre-Condiciones:
+El usuario debe haber iniciado sesión.
+El usuario debe Estar en la pantalla de perfil.
+el usuario presiona el botón de seguridad.
+Condición final de éxito:
+	El usuario cambia su dirección de correo electrónico.
+Condición final de fallo:
+	El usuario no puede cambiar su dirección de correo electrónico.
+Actor primario:
+	Usuario.
+Disparador:
+	El usuario presiona el botón “Cambiar Correo”.
+Escenario principal de éxito:
+El usuario presiona el botón “cambiar correo”
+El sistema muestra la ventana de cambio de correo.
+El usuario introduce su contraseña, el nuevo correo y presiona aceptar
+El sistema valida que la contraseña sea correcta, que el correo tenga el formato requerido y muestra un mensaje de éxito.
+	El caso de uso termina.
+Extensiones:
+2.3. 	El usuario presiona cancelar, el caso de uso termina.
+2.4.1.	La contraseña es incorrecta(se muestra un mensaje de error y se cierra la sesión del usuario, el caso de uso termina)
+2.4.2. El correo no tiene el formato requerido(se muestra un mensaje de error y se va al paso 2.3).
 
-   1.1. Pre-condiciones:
 
-      1.1.1. El usuario debe haber ingresado al sistema.
 
-   1.2. Condición final de éxito:
 
-     El usuario actualiza su información personal.
+Caso de uso: Desactivar Cuenta Propia, Código: CU-M10-05
 
-   1.3. Condición final de fallo:
+Información Característica:
+Pre-Condiciones:
+El usuario debe haber iniciado sesión.
+El usuario debe Estar en la pantalla de perfil.
+El usuario debe presionar el botón “seguridad”
+Condición final de éxito:
+	La cuenta del usuario cambia su estado a “desactivada”
+Condición final de fallo:
+	El usuario no puede desactivar su cuenta.
+Actor primario:
+	Usuario
+Disparador:
+El usuario presiona el botón “desactivar cuenta”
 
-     El usuario no puede actualizar su información personal.
 
-   1.4. Actor primario:
+Escenario principal de éxito:
+El usuario presiona el botón desactivar cuenta.
+El sistema muestra un mensaje de diálogo solicitando la contraseña del usuario
+El usuario ingresa la contraseña y presiona aceptar
+El sistema valida la contraseña y muestra un mensaje de verificación.
+El usuario nuevamente presiona aceptar.
+El sistema desactiva la cuenta del usuario, muestra un mensaje de éxito y cierra la sesion activa. 
+El caso de uso termina.
+Extensiones:
+	2.3,2.5. El usuario presiona cancelar(el caso de uso termina).
+2.4. 	La contraseña es incorrecta(el sistema muestra un mensaje de error y                se cierra la sesión del usuario).
 
-     Usuario del sistema.
 
-   1.5. Disparador:
 
-     El usuario selecciona la opción configuración.
 
-2. Escenario principal de éxito
+Caso de uso: Crear Usuario Administrador, Código: CU-M10-06
 
-   2.1. El usuario selecciona la opción configuración.
+Información Característica:
+Pre-Condiciones:
+El usuario debe haber iniciado sesión.
+El usuario debe Estar en la pantalla de perfil.
+Condición final de éxito:
+Condición final de fallo:
+Actor primario:
+Disparador:
 
-   2.2. El sistema muestra la ventana de configuración de perfil.
 
-   2.3. El usuario cambia los atributos deseados y presiona aceptar.
+Escenario principal de éxito:
+Extensiones:
+Sub-Variaciones:
+Planificación:
 
-   2.4. El sistema valida que los campos tengan el formato correcto y que no estén vacíos en el caso de ser obligatorios.
-     
-   El Caso de uso termina.
 
-3. Extensiones
-   
-2.3. El usuario presiona el botón "Cancelar". El caso de uso termina.
 
-2.3.1 El sistema muestra la pantalla de inicio.
 
-2.4. El usuario ingresa algún campo que no tiene el formato necesario o algún campo obligatorio esta vacío.
+Caso de uso: Gestionar cuentas de usuarios, Código: CU-M10-07
 
-2.4.1 Se muestra mensaje de error y se retorna al paso 2.5.
+Información Característica:
+Pre-Condiciones:
+El usuario debe haber iniciado sesión.
+El usuario debe Estar en la pantalla de perfil.
+Condición final de éxito:
+Condición final de fallo:
+Actor primario:
+Disparador:
 
-4. Sub-variaciones
-5. Planificación
 
------0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0
+Escenario principal de éxito:
+Extensiones:
+Sub-Variaciones:
+Planificación:
 
 
-Caso de Uso: Actualizar Contraseña Código: CU_M10_02
-1. Información Característica
 
-   1.1. Pre-condiciones:
 
-     1.1.1. El usuario debe haber ingresado al sistema.
 
-     1.1.2. El usuario debe estar en la pantalla de opciones de seguridad
 
-   1.2. Condición final de éxito:
 
-     El usuario actualiza su contraseña.
 
-   1.3. Condición final de fallo:
 
-     El usuario no puede actualizar su contraseña.
+Caso de uso: Gestionar Equipo Favorito, Código: CU-M10-08
 
-   1.4. Actor primario:
+Información Característica:
+Pre-Condiciones:
+El usuario debe encontrarse en el caso de uso “Configurar Perfil”
+Condición final de éxito:
+	El usuario añade o elimina países de su lista de favoritos.
+Condición final de fallo:
+	El usuario no puede editar su lista de jugadores paises.
+Actor primario:
+	Usuario.
+Disparador:
+El usuario presiona el botón “Países Favoritos”.
+Escenario principal de éxito:
+El usuario presiona el botón “Países Favoritos”.
+El Sistema muestra la ventana de “Selección de países”
+El Usuario marca o desmarca países de su lista de países favoritos presionando el botón de “Estado” en la columna de “Acción”
+El sistema añade o excluye países de la lista de favoritos.
+Extensiones:
+2.3.	El usuario puede buscar por nombres los países.
+Sub-Variaciones:
+Planificación:
 
-     Usuario del sistema.
 
-   1.5. Disparador:
 
-     El usuario presiona el botón "Cambiar contraseña".
 
-2. Escenario principal de éxito
+Caso de uso: Gestionar Jugadores Favoritos, Código: CU-M10-09
 
-   2.1. El usuario presiona el botón "Cambiar contraseña".
+Información Característica:
+Pre-Condiciones:
+El usuario debe encontrarse en el caso de uso “Configurar Perfil”
+Condición final de éxito:
+El usuario añade o elimina jugadores de su lista de favoritos.
+Condición final de fallo: 
+El usuario no puede editar su lista de jugadores favoritos.
+Actor primario:	
+Usuario
+Disparador:
+El usuario presiona el botón “Jugadores Favoritos”
 
-   2.2. El sistema muestra una ventana solicitando la nueva contraseña y una verificación de la anterior
-     
-   2.3. El usuario introduce las contraseñas solicitadas y presiona el botón "actualizar contraseña"
 
-   2.4. El sistema valida que la contraseña sea correcta y que la nueva contraseña tenga el formato requerido. 
-
-El Caso de uso termina.
-
-3. Extensiones
-   
-   2.3.1 El usuario presiona botón "Cancelar". El caso de uso termina.
-   
-   2.3.1.1 El sistema muestra la pantalla de "Opciones de seguridad".
-
-   2.3.2. El usuario ingresa algún campo que no cumple con el formato requerido.
-
-   2.3.2.1. El sistema muestra un mensaje de error. Se retorna al paso 2.2
-
-   2.3.3. El usuario ingresa la contraseña en el campo "contraseña anterior" la cual no coincide con la actual.
-
-   2.3.3.1. El sistema cierra la sesión del usuario y envía un correo de advertencia de intento fallido de cambio de contraseña a la dirección de correo del usuario.
-
-4. Sub-variaciones
-5. Planificación
-
-
------0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0
-
-
-Caso de Uso: Actualizar Correo Electrónico Código: CU_M10_03
-1. Información Característica
-
-   1.1. Pre-condiciones:
-
-     1.1.1. El usuario debe haber ingresado al sistema.
-
-     1.1.2. El usuario debe estar en la pantalla de perfil.
-
-   1.2. Condición final de éxito:
-
-     El usuario actualiza su dirección de correo electrónico.
-
-   1.3. Condición final de fallo:
-
-     El usuario no puede actualizar su dirección de correo electrónico.
-
-   1.4. Actor primario:
-
-     Usuario del sistema.
-
-   1.5. Disparador:
-
-     Presionar botón "Cambiar Correo".
-
-2. Escenario principal de éxito
-
-   2.1. El usuario presiona el botón opciones.
-
-   2.2. El sistema muestra una lista de opciones disponibles.
-
-   2.3. El usuario selecciona la opción Seguridad.
-
-   2.4. El sistema muestra la ventana de Configuración de seguridad.
-
-   2.5. El usuario elige la opción cambiar correo.
-
-   2.6. El sistema muestra una ventana solicitando la contraseña del usuario y la nueva dirección de correo electrónico.
-     
-   2.7. El usuario introduce la contraseña, el nuevo correo electrónico y presiona el botón "aceptar"
-
-   2.8. El sistema valida que el campo de correo tenga el formato necesario y que la contraseña sea correcta.
-
-El Caso de uso termina.
-
-3. Extensiones
-   
-   2.5. El usuario presionó botón "Atrás". El caso de uso termina.
-
-   2.7.1. El usuario presiona el botón "Cancelar". El caso de uso termina.
-
-   2.7.2. El correo electrónico no tiene el formato requerido.
-
-   2.7.2.1. Se muestra mensaje de error y se retorna al paso 2.6.
-
-   2.7.3. El usuario introduce una contraseña incorrecta.
-
-   2.7.3.1 Se cierra la sesión y se envía un correo de advertencia de intento fallido de cambio de correo a la dirección de correo del usuario. El caso de uso termina.
-
-   2.7.4. El correo electrónico brindado ya está siendo utilizado
-
-   2.7.4.1 Se muestra un mensaje de error y se retorna al paso 2.6.
-
-4. Sub-variaciones
-5. Planificación
-
-
------0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0-----0
-
-
-Caso de Uso: Desactivar Cuenta Código: CU_M10_04
-1. Información Característica
-
-   1.1. Pre-condiciones:
-
-     1.1.1. El usuario debe haber ingresado al sistema.
-
-     1.1.2. El usuario debe estar en la pantalla de perfil.
-
-   1.2. Condición final de éxito:
-
-     El usuario cambia el estado de su cuenta a “desactivada”.
-
-   1.3. Condición final de fallo:
-
-     El usuario no puede desactivar su cuenta.
-
-   1.4. Actor primario:
-
-     Usuario del sistema.
-
-   1.5. Disparador:
-
-     Presionar botón "Desactivar mi cuenta".
-
-2. Escenario principal de éxito
-
-   2.1. El usuario presiona el botón opciones.
-
-   2.2. El sistema muestra una lista de opciones disponibles.
-
-   2.3. El usuario selecciona la opción Seguridad.
-
-   2.4. El sistema muestra la ventana de Configuración de seguridad.
-
-   2.5. El usuario elige la opción Desactivar cuenta.
-
-   2.6. El sistema muestra una ventana de alerta.
-     
-   2.7. El usuario presiona el botón "aceptar".
-
-   2.8. El sistema muestra una ventana solicitando la contraseña del usuario.
-   
-   2.9. El usuario introduce la contraseña y presiona “aceptar”.
-
-   2.10. El sistema valida la contraseña y envía un mensaje de alerta.
-
-   2.11. El cliente presiona aceptar.
-
-   2.12. El sistema muestra un mensaje de éxito y cierra la sesión del usuario.
-El Caso de uso termina.
-
-3. Extensiones
-   
-   2.5. El usuario presiona el botón "Atrás". El caso de uso termina.
-
-   2.7. El usuario presiona el botón "Atrás". El caso de uso termina.
-
-   2.9. El usuario presiona el botón "Atrás". El caso de uso termina.
-
-   2.10. La clave brindada no coincide con la del usuario, se cierra la sesión y se envía un mensaje de alerta a la dirección de correo del usuario. El caso de uso termina.
-
-   2.11. El usuario presiona el botón "Cancelar". El caso de uso termina.
-
-4. Sub-variaciones
-5. Planificación
-
-
+Escenario principal de éxito:
+El usuario presiona el botón “Jugadores Favoritos”.
+El Sistema muestra la ventana de gestión de jugadores
+El Usuario marca o desmarca jugadores de su lista de favoritos presionando el botón de “Estado” en la columna de “Acción”
+El sistema añade o excluye jugadores de la lista de favoritos.
+Extensiones:
+2.3.1 El usuario puede filtrar la búsqueda por nombre, apellido y el país que representan los jugadores.
+Sub-Variaciones:
+Planificación:
