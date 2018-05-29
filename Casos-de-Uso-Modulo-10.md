@@ -266,7 +266,7 @@ Condición final de fallo:
 
 Actor primario:
 
-       Usuario.
+       Usuario Administrador.
 
 Disparador:
 
@@ -291,76 +291,112 @@ electrónico) y crea la cuenta
 
 Caso de uso: Gestionar cuentas de usuarios, Código: CU-M10-07
 
-Información Característica:
-Pre-Condiciones:
-El usuario debe haber iniciado sesión.
-El usuario debe Estar en la pantalla de perfil.
-Condición final de éxito:
-Condición final de fallo:
-Actor primario:
-Disparador:
+1. Información Característica:
 
+1.1. Pre-Condiciones:
 
-Escenario principal de éxito:
-Extensiones:
-Sub-Variaciones:
-Planificación:
+1.1.1. El usuario administrador debe haber ingresado al sistema
+ 
+1.1.2. El usuario administrador debe presiono el botón "Gestionar usuarios".
 
+1.2.Condición final de éxito:
 
+ El usuario cambia el estado de los usuarios.
 
+1.3. Condición final de fallo:
 
+ El administrador no puede cambiar el estado de los usuarios
 
+1.4. Actor primario:
 
+ Usuario administrador. 
 
+1.5. Disparador:
 
+ El usuario administrador debe presiono el botón "usuarios activos" o "usuarios inactivos".
+
+2. Escenario principal de éxito:
+
+2.1. El usuario administrador debe presiono el botón "usuarios activos" o "usuarios inactivos".
+
+2.2. El sistema carga la lista de usuarios.
+
+2.3. El Usuario administrador cambia el estado de un usuario entre activo e inactivo presionando el botón de “Estado” en 
+la columna de “Acción”
+
+ El caso de uso termina.
 
 Caso de uso: Gestionar Equipo Favorito, Código: CU-M10-08
 
-Información Característica:
-Pre-Condiciones:
+1.Información Característica:
+1.1. Pre-Condiciones:
+ 
 El usuario debe encontrarse en el caso de uso “Configurar Perfil”
-Condición final de éxito:
-	El usuario añade o elimina países de su lista de favoritos.
-Condición final de fallo:
-	El usuario no puede editar su lista de jugadores paises.
-Actor primario:
-	Usuario.
-Disparador:
-El usuario presiona el botón “Países Favoritos”.
-Escenario principal de éxito:
-El usuario presiona el botón “Países Favoritos”.
-El Sistema muestra la ventana de “Selección de países”
-El Usuario marca o desmarca países de su lista de países favoritos presionando el botón de “Estado” en la columna de “Acción”
-El sistema añade o excluye países de la lista de favoritos.
-Extensiones:
-2.3.	El usuario puede buscar por nombres los países.
-Sub-Variaciones:
-Planificación:
 
+1.2. Condición final de éxito:
 
+ El usuario añade o elimina países de su lista de favoritos.
+
+1.3. Condición final de fallo:
+ El usuario no puede editar su lista de jugadores paises.
+
+1.4. Actor primario:
+
+ Usuario.
+
+1.5. Disparador:
+
+El usuario presiona el botón “Países Favoritos”.
+
+2. Escenario principal de éxito:
+
+2.1. El usuario presiona el botón “Países Favoritos”.
+
+2.2. El Sistema muestra la ventana de “Selección de países”
+
+2.3 El Usuario marca o desmarca países de su lista de países favoritos presionando el botón de “Estado” en la columna de “Acción”
+
+2.4. El sistema añade o excluye países de la lista de favoritos.
+
+3.Extensiones:
+
+2.3. El usuario puede buscar por nombres los países.
 
 
 Caso de uso: Gestionar Jugadores Favoritos, Código: CU-M10-09
 
-Información Característica:
-Pre-Condiciones:
-El usuario debe encontrarse en el caso de uso “Configurar Perfil”
-Condición final de éxito:
+1. Información Característica:
+
+1.1.Pre-Condiciones:
+
+ El usuario debe encontrarse en el caso de uso “Configurar Perfil”
+
+1.2.Condición final de éxito:
+
 El usuario añade o elimina jugadores de su lista de favoritos.
-Condición final de fallo: 
+
+1.3.Condición final de fallo: 
+
 El usuario no puede editar su lista de jugadores favoritos.
-Actor primario:	
+
+1.4.Actor primario:	
+
 Usuario
-Disparador:
+
+1.5.Disparador:
+
 El usuario presiona el botón “Jugadores Favoritos”
 
+2.Escenario principal de éxito:
 
-Escenario principal de éxito:
-El usuario presiona el botón “Jugadores Favoritos”.
-El Sistema muestra la ventana de gestión de jugadores
-El Usuario marca o desmarca jugadores de su lista de favoritos presionando el botón de “Estado” en la columna de “Acción”
-El sistema añade o excluye jugadores de la lista de favoritos.
-Extensiones:
+2.1.El usuario presiona el botón “Jugadores Favoritos”.
+
+2.2.El Sistema muestra la ventana de gestión de jugadores
+
+2.3.El Usuario marca o desmarca jugadores de su lista de favoritos presionando el botón de “Estado” en la columna de “Acción”
+
+2.4.El sistema añade o excluye jugadores de la lista de favoritos.
+
+3.Extensiones:
+
 2.3.1 El usuario puede filtrar la búsqueda por nombre, apellido y el país que representan los jugadores.
-Sub-Variaciones:
-Planificación:
