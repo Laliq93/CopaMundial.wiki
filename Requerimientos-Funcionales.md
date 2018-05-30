@@ -3,8 +3,8 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ## Módulo 1
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
-| CM_RF_01_01 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_01_02 | El sistema permitirá TEXTO AQUI.	| Alta |
+| CM_RF_01_01 | El sistema permitirá el autoregistro del usuario. | Alta |
+| CM_RF_01_02 | El sistema permitirá el inicio de sesión del usuario.	| Alta |
 | CM_RF_01_03 | El sistema permitirá TEXTO AQUI.| Alta |
 | CM_RF_01_04 | El sistema permitirá TEXTO AQUI.| Alta | 
 | CM_RF_01_05 | El sistema permitirá TEXTO AQUI.	| Alta |
