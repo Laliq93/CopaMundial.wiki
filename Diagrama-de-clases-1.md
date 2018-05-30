@@ -1,0 +1,1 @@
+* Diagrama de clases segunda entrega: ![diagrama de dominio copamundial](https://user-images.githubusercontent.com/32724100/40742381-5dd257ae-641c-11e8-8bb3-bb2880054456.jpg)
