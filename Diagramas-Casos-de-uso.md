@@ -1,4 +1,4 @@
-* Diagramas CU modulo 01
+* [Diagramas CU modulo 1](https://github.com/Laliq93/CopaMundial/wiki/Diagramas-Casos-de-uso-Modulo-1)
 * Diagramas CU modulo 02
 * Diagramas CU modulo 03
 * Diagramas CU modulo 04
