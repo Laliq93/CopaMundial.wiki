@@ -24,9 +24,9 @@
    + [Casos de Uso](https://github.com/Laliq93/Desarrollo2018/wiki/Casos-de-Uso)
    + [Diagramas de Casos de Uso](https://github.com/Laliq93/CopaMundial/wiki/Diagramas-Casos-de-uso)
    + [Diagramas de Secuencia](https://github.com/Laliq93/Desarrollo2018/wiki/Diagramas-de-secuencia)
-   + [Modelo Entidad-Relación]
-   + [Diagrama de Clases - Entrega 2]
-   + [Diagrama de Clases - Entrega 3]
+   + [Modelo Entidad-Relación](https://github.com/Laliq93/Desarrollo2018/wiki/Modelo-entidad-relacion)
+   + [Diagrama de Clases - Entrega 2](https://github.com/Laliq93/Desarrollo2018/wiki/Diagrama-de-clases-1)
+   + [Diagrama de Clases - Entrega 3](https://github.com/Laliq93/Desarrollo2018/wiki/Diagrama de clases-2)
 
 ## Documento DAS
 
