@@ -12,13 +12,13 @@ o	Interfaz de recuperación de contraseña.
 
 o	Interfaz de página de inicio.
 
-o	
+o	Interfaz de configuración de usuario.
 
-o	
+o	Interfaz de gestión de favoritos.
 
-o	
+o	Interfaz de configuración de opciones de seguridad del usuario.
 
-o	
+o	Interfaz de gestión de usuarios.
 
 o	
 
