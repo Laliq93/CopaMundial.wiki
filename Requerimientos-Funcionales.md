@@ -4,14 +4,8 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
 | CM_RF_01_01 | El sistema permitirá el autoregistro del usuario. | Alta |
-| CM_RF_01_02 | El sistema permitirá el inicio de sesión del usuario.	| Alta |
-| CM_RF_01_03 | El sistema permitirá TEXTO AQUI.| Alta |
-| CM_RF_01_04 | El sistema permitirá TEXTO AQUI.| Alta | 
-| CM_RF_01_05 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_01_06 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_01_07 | El sistema permitirá TEXTO AQUI. | Alta |
-| CM_RF_01_08 | El sistema permitirá TEXTO AQUI.	| Alta |
-| CM_RF_01_09 | El sistema permitirá TEXTO AQUI. | Alta |
+| CM_RF_01_02 | El sistema permitirá el inicio de sesión del usuario administrador y del usuario regular.	| Alta |
+| CM_RF_01_03 | El sistema permitirá la recuperación de clave a través de un código autogenerado enviado a su correo.| Alta |
 
 ## Módulo 2
 | Identificador | Requerimiento | Prioridad |
