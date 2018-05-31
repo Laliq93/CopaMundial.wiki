@@ -39,6 +39,7 @@
 | colspan="2" | 
 * 2.4 El formato de fecha no es valido.
 * 2.4.1 Los datos necesarios para la creación del partido no existen.
+* 2.4.2 El estadio seleccionado no esta disponible.
 * 2.5 El usuario presionó el botón "Cancelar". El caso de uso termina.
 |}
 
@@ -81,6 +82,7 @@
 |-
 | colspan="2" | 
 * 2.4 Los datos necesarios para la creación de alineación no existen.
+* 2.4.1 El partido no existe.
 * 2.5 El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
@@ -122,6 +124,7 @@
 | colspan="2" | 
 * 2.4 El formato de fecha no es valido.
 * 2.4.1 Los datos necesarios para la creación del partido no existen.
+* 2.4.2 El estadio seleccionado no esta disponible.
 * 2.5 El usuario presionó botón "Cancelar". El caso de uso termina.
 |}
 
