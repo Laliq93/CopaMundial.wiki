@@ -3,7 +3,7 @@
 * Diagramas CU modulo 03
 * Diagramas CU modulo 04
 * Diagramas CU modulo 05
-* Diagramas CU modulo 06
+* Diagramas CU modulo 06(https://github.com/Laliq93/CopaMundial/wiki/Diagramas-Casos-de-uso-Modulo-6)
 * Diagramas CU modulo 07
 * Diagramas CU modulo 08
 * Diagramas CU modulo 09
