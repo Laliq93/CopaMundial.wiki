@@ -48,10 +48,7 @@ El sistema COPA MUNDIAL posee un módulo para la gestión de logros el cual le p
 El sistema COPA MUNDIAL posee un módulo para la gestión de apuestas el cual le permitirá al usuario final compartir su opinión acerca de un partido y su posible resultado con la comunidad indicando: la victoria, empate o derrota de uno de los equipos en el partido. Además, contará con varias funcionalidades entre las cuales estarán: la gestión de apuestas, como lo indica el nombre del módulo, que abarca la consulta, agregación, modificación y eliminación del mismo.
 
 ## **Módulo para la gestión de desempeño y estadísticas**
-
-![En construccion :D](http://cortinasmagaly.esy.es/wp-content/uploads/2015/07/enConstruccion.png)
-(En construcción :D)
-
+El sistema COPA MUNDIAL posee un módulo para la gestión de desempeño y estadísticas en donde el usuario podrá visualizar las diferentes estadísticas y el desempeño de cada equipo que participe en el torneo, así como también de los diferentes jugadores que los componen, entre dicha información el usuario podrá encontrar, por ejemplo: cantidad de tarjetas amarillas, cantidad de tarjetas rojas, asistencias, goles anotados, goles recibidos, entre otros. Además, el usuario podrá observar la información más relevante de cada uno de los partidos que hayan culminado hasta la fecha en donde podrá encontrar la información más relevante sobre el mismo, por ejemplo: lugar en donde se realizó el partido, marcador final, y una tabla comparativa con el rendimiento de cada equipo que participó en dicho encuentro. Para finalizar, el usuario también podrá acceder a una sección de predicciones tanto de jugador como de un equipo en particular en donde podrá observar cual es la probabilidad de que ocurra algún evento en los partidos futuros.
 ## **Módulo para la gestión de usuario y configuración**
 
 El sistema COPA MUNDIAL posee un modulo que permite configurar los atributos del usuario(nombre, apellido, fecha de nacimiento, genero, correo electrónico, contraseña, foto de perfil), permite a un usuario desactivar su cuenta, cambiar sus equipos y jugadores favoritos. Tambien permite al usuario cambiar opciones de accesibilidad del sistema como el idioma, permite la creación de usuarios administradores que pueden crear otros usuarios administradores y desactivar cuentas de usuarios.
