@@ -160,10 +160,10 @@
 
 |}
 
-==='''CU_M5_04: Eliminar Jugador'''===
+==='''CU_M5_04: Mostrar Jugadores'''===
 {| 
 !Caso de uso
-|Eliminar Jugador
+|Mostrar Jugadores
 |- 
 !Código
 |CU_M5_04
@@ -172,32 +172,31 @@
 |-
 |colspan="2"|
 *1. Usuario registrado en el sistema
-*2. El Jugador debe existir.
+*2. Debe existir al menos un Jugador.
 |-
 !Condición Final del Éxito
-|Usuario Elimina un Jugador
+|Usuario visualiza los jugadores en el sistema
 |-
 !Condición Final de Fallo
-|Usuario no Elimina un Jugador
+|Usuario no visualiza los jugadores en el sistema
 |-
 !Actor Primario
-|Usuario Administrador
+|Usuario
 |-
 !Disparador
-|Presionar Botón “Eliminar Jugador”
+|Presionar Botón “Jugadores”
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-*1. El Usuario presiona el botón “Eliminar Jugador”.
-*2. El Sistema muestra ventana de Confirmación.
-*3. El Usuario presiona el botón “Aceptar”.
-*4. El Sistema elimina al jugador, el caso de uso termina.
+*1. El Usuario presiona el botón “Jugadores”
+*2. El Sistema muestra ventana de Jugadores.
+*3. El Usuario visualiza la lista de jugadores en el sistema, el caso de uso termina.
 |-
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-*3.1 El Usuario presiona el botón “Cancelar”, el caso de uso termina.
+*3.1 El Usuario no presiona el botón “Ver Jugadores”, el caso de uso termina.
 |-
 |-
 !colspan="2"|Sub-variaciones
