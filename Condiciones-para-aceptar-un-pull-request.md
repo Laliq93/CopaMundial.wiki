@@ -20,4 +20,4 @@ Las peticiones pueden ser realizadas fuera de este horario, respetando que la ac
 
 ***
 
-## El repositorio se cerrará el **viernes 22 de junio a las 8:00 PM** momento en el cual empezará el proceso de QA.
+## El repositorio se cerrará el **viernes 29 de junio a las 8:00 PM** momento en el cual empezará el proceso de QA.
