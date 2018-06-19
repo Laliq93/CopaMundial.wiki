@@ -23,7 +23,7 @@
 |1|Sabina Quiroga|5|
 |4|Marvian Montoya, Luis Valladares, Ismael Teixeira|6|
 |5|Dario Loyo, Camilo Perez|1|
-|6|Giselle Mingue, Minerva Morales|7|
+|6|Minerva Morales|7|
 |7|Alejandro Camba|4|
 |8|Laura Quiñones|10|
 |9|Jose Angel Calcaño, Maria Alejandra Arriaga, Yonder Rosales|2|
