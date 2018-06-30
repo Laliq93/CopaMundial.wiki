@@ -11,15 +11,15 @@ Código: CU_M8_01
 
 1.2. Condición final de éxito
 
- El usuario registra su apuesta.
+ *El usuario registra su apuesta.
  
 1.3. Condición final de fallo
 
- El usuario no puede realizar la apuesta.
+ *El usuario no puede realizar la apuesta.
   
 1.4. Actor primario
 
- Usuario.
+ *Usuario.
 
 1.5. Disparador
 
