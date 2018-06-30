@@ -50,65 +50,98 @@ Código: CU_M8_01
 >El CU termina.
 
 Caso de Uso:  Visualizar apuestas finalizadas
+
 Código: CU_M8_02
+
 1. Información Característica 
-1.1. Pre-condiciones:**  
-1.1.1. El usuario debe haber ingresado al sistema
-1.1.2. EL usuario se debe encontrar en la pagina de apuestas
-1.1.3. El usuario debe presionar el botón " Ver mis apuestas"
-**1.2. Condición final de éxito:**  
->  El usuario visualiza las apuestas.
+
+1.1. Pre-condiciones:
+
+ 1.1.1. El usuario debe haber ingresado al sistema
+
+ 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
+
+ 1.1.3. El usuario debe presionar el botón " Ver mis apuestas"
+
+1.2. Condición final de éxito: 
+
+ El usuario visualiza las apuestas.
  
-**1.3. Condición final de fallo:**  
-> El usuario no puede visualizar las apuestas culminadas.
+1.3. Condición final de fallo:  
+
+ El usuario no puede visualizar las apuestas culminadas.
   
-**1.4. Actor primario:**  
-> Usuario.
+1.4. Actor primario: 
 
-**1.5. Disparador:**  
-> Presionar botón "Apuestas finalizadas".
+ Usuario.
 
-#### 2. Escenario principal de éxito
-* >2.1. El usuario presiona botón Ver apuestas finalizadas.
-* >2.2. El sistema muestra la ventana de apuestas finalizadas.
-* >El CU termina.
-***
+1.5. Disparador:  
 
-### Caso de Uso: Gestionar apuestas.
-### Código: CU_M8_03
-#### 1. Información Característica 
-**1.1. Pre-condiciones:**  
-* > 1.1.1. El usuario debe haber ingresado al sistema
-* > 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
-* > 1.1.3. El usuario debe presionar el botón "Gestionar apuestas"
+ Presionar botón "Apuestas finalizadas".
 
-**1.2. Condición final de éxito:**  
->  El usuario modifica alguna apuesta realizada.
+2. Escenario principal de éxito
+
+ 2.1. El usuario presiona botón Ver apuestas finalizadas.
+
+ 2.2. El sistema muestra la ventana de apuestas finalizadas.
+
+>El CU termina.
+
+
+Caso de Uso: Gestionar apuestas.
+
+Código: CU_M8_03
+
+1. Información Característica 
+
+1.1. Pre-condiciones:
+
+ 1.1.1. El usuario debe haber ingresado al sistema
+
+ 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
+
+ 1.1.3. El usuario debe presionar el botón "Gestionar apuestas"
+
+1.2. Condición final de éxito:  
+
+ El usuario modifica alguna apuesta realizada.
  
-**1.3. Condición final de fallo:**  
-> El usuario no puede modificar sus apuestas.
+1.3. Condición final de fallo:  
+
+ El usuario no puede modificar sus apuestas.
   
-**1.4. Actor primario:**  
-> Usuario.
+1.4. Actor primario:  
 
-**1.5. Disparador:**  
-> Presionar botón "Gestionar apuestas".
+ Usuario.
 
-#### 2. Escenario principal de éxito
-* >2.1. El usuario presiona botón gestionar apuestas.
-* >2.2. El sistema muestra la ventana de apuestas vigentes.
-* >2.3. El usuario selecciona el tipo de apuesta.
-* >2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
-* >2.5. El usuario selecciona un nuevo valor para la apuesta y presiona el botón aceptar.
-* >2.6. El sistema valida que la información tenga el formato correcto.
-* >El CU termina.
+1.5. Disparador:  
 
-#### 3. Extensiones
-* >3.1. El usuario intenta modificar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
+ Presionar botón "Gestionar apuestas".
 
-#### 4. Sub-variaciones
-* >4.1. Eliminar apuesta.
-***
+2. Escenario principal de éxito
+
+ 2.1. El usuario presiona botón gestionar apuestas.
+ 
+ 2.2. El sistema muestra la ventana de apuestas vigentes.
+
+ 2.3. El usuario selecciona el tipo de apuesta.
+
+ 2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
+
+ 2.5. El usuario selecciona un nuevo valor para la apuesta y presiona el botón aceptar.
+
+ 2.6. El sistema valida que la información tenga el formato correcto.
+
+>El CU termina.
+
+3. Extensiones
+
+ 3.1. El usuario intenta modificar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
+
+4. Sub-variaciones
+
+ 4.1. Eliminar apuesta.
+
 
 ### Caso de Uso: Eliminar apuesta.
 ### Código: CU_M8_04
