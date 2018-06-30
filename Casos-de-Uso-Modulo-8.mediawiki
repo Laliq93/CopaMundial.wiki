@@ -1,248 +1,128 @@
-=='''Modulo 1.8: Gestión de Apuestas.'''==
+* * ## Modulo 8: Apuestas.   
+*** 
+### Caso de Uso: Realizar apuesta
+### Código: CU_M8_01
+#### 1. Información Característica 
 
-==='''CU_M8_01: Crear Apuesta'''===
-{| 
-!Caso de uso
-|Crear Apuesta
-|- 
-!Código
-|CU_M8_01
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-# El usuario deberá estar registrado en la app.
-# El usuario deberá estar dentro de la app.
-# El usuario deberá estar dentro de la pestaña Apuestas.
-|-
-!Condición Final del Éxito
-|Usuario crea una nueva apuesta.
-|-
-!Condición Final de Fallo
-|No se realiza la operación de crear apuesta.
-|-
-!Actor Primario
-|Usuario.
-|-
-!Disparador
-|El usuario presiona el botón "Ver Partido".
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-# El usuario presiona el botón "Ver Partido".
-# El sistema direcciona al usuario a la ventana de "Ver Partido" y muestra los logros del partido seleccionado.
-# El usuario selecciona los logros que desea apostar.
-# El usuario presiona el botón "Apostar".
-# El sistema mostrara un mensaje en la pantalla de “¿Está seguro que desea apostar estos logros?”.
-# El usuario presiona el botón “SÍ”.
-# El sistema registra una nueva apuesta. El caso de uso termina.
+**1.1. Pre-condiciones:**  
+* > 1.1.1. El usuario debe haber ingresado al sistema
+* > 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-3.1 El usuario no selecciona ningún logro.<br>
-  3.1.1 El sistema muestra en la pantalla un mensaje de “No ha seleccionado ningún logro para esta apuesta, debe <br>
-seleccionar al menos un logro”. Se regresa al paso 2.<br>
-6.1 El usuario selecciona el botón “NO”. Se regresa al paso 2.<br>
+**1.2. Condición final de éxito:**  
+>  El usuario registra su apuesta.
+ 
+**1.3. Condición final de fallo:**  
+> El usuario no puede realizar la apuesta.
+  
+**1.4. Actor primario:**  
+> Usuario.
 
-|-
-|-
-!colspan="2"|Sub-variaciones
-|-
-|colspan="2"|
+**1.5. Disparador:**  
+> Presionar botón "Apuestas".
+> Presionar botón "Realizar Apuestas".
 
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: Alta
-#Fecha: 24/04/2018
-|}
+#### 2. Escenario principal de éxito
+* >2.1. El usuario presiona botón Apuestas.
+* >2.2. El sistema muestra la ventana de apuestas, la cual contiene una tabla con todos los logros disponibles.
+* >2.3. El usuario selecciona el tipo de apuesta.
+* >2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
+* >2.5. El usuario selecciona un numero, equipo, jugador o si considera que el logro sucederá o no (si o no), dependiendo del tipo de apuesta(apuesta de numero, equipos, jugadores o, verdadero o falso respectivamente), luego, presiona el botón aceptar.
+* >2.4.  El sistema valida que la información introducida cumpla con el formato pertinente.
+* >El CU termina.
 
+#### 3. Extensiones
+* >3.1. El usuario intenta realizar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
+***
 
+***
 
+### Caso de Uso:  Visualizar apuestas finalizadas
+### Código: CU_M8_02
+#### 1. Información Característica 
+**1.1. Pre-condiciones:**  
+* > 1.1.1. El usuario debe haber ingresado al sistema
+* > 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
+* > 1.1.3. El usuario debe presionar el botón " Ver mis apuestas"
+**1.2. Condición final de éxito:**  
+>  El usuario visualiza las apuestas.
+ 
+**1.3. Condición final de fallo:**  
+> El usuario no puede visualizar las apuestas culminadas.
+  
+**1.4. Actor primario:**  
+> Usuario.
 
-==='''CU_M8_02: Consultar apuestas'''===
-{| 
-!Caso de uso
-|Consultar apuestas
-|- 
-!Código
-|CU_M8_02
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-# El usuario deberá estar registrado en la app.
-# El usuario deberá estar dentro de la app.
-# El usuario deberá estar dentro de la pestaña Apuestas.
-# El usuario deberá tener al menos una apuesta registrada en la app. 
-|-
-!Condición Final del Éxito
-|Usuario consulta una apuesta.
-|-
-!Condición Final de Fallo
-|No se realiza la operación de consultar apuesta.
-|-
-!Actor Primario
-|Usuario.
-|-
-!Disparador
-|El usuario presiona el botón "Ver Apuestas".
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-# El usuario presiona el botón "Ver Apuestas".
-# El sistema mostrara todas las apuestas del usuario. El caso de uso termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-1.1 El usuario no tiene apuestas realizadas<br>
-  1.1.1 El sistema muestra en la pantalla un mensaje de “Usted no tiene ninguna apuesta realizada”.<br>
-  1.1.2 El usuario presiona el botón "Aceptar". El caso de uso termina.<br>
-|-
-|-
-!colspan="2"|Sub-variaciones
-|-
-|colspan="2"|
+**1.5. Disparador:**  
+> Presionar botón "Apuestas finalizadas".
 
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: Alta
-#Fecha: 24/04/2018
-|}
+#### 2. Escenario principal de éxito
+* >2.1. El usuario presiona botón Ver apuestas finalizadas.
+* >2.2. El sistema muestra la ventana de apuestas finalizadas.
+* >El CU termina.
+***
 
+### Caso de Uso: Gestionar apuestas.
+### Código: CU_M8_03
+#### 1. Información Característica 
+**1.1. Pre-condiciones:**  
+* > 1.1.1. El usuario debe haber ingresado al sistema
+* > 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
+* > 1.1.3. El usuario debe presionar el botón "Gestionar apuestas"
 
-==='''CU_M8_03: Modificar Apuesta'''===
-{| 
-!Caso de uso
-|Modificar Apuesta
-|- 
-!Código
-|CU_M8_03
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-# El usuario deberá estar registrado en la app.
-# El usuario deberá estar dentro de la app.
-# El usuario deberá estar dentro de la pestaña Apuestas.
-# El usuario deberá tener al menos una apuesta registrada en la app. 
-|-
-!Condición Final del Éxito
-|Usuario modifica una apuesta existente.
-|-
-!Condición Final de Fallo
-|No se realiza la operación de modificar apuesta.
-|-
-!Actor Primario
-|Usuario.
-|-
-!Disparador
-|El usuario presiona el botón "Modificar" en la apuesta creada que desea modificar.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-# El usuario presiona el botón "Modificar" en la apuesta creada que desea modificar.
-# El sistema valida que el partido no haya comenzado y muestra la ventana con los datos de la apuesta seleccionada.
-# El usuario seleccionara nuevamente los logros que de desea apostar para dicho partido 
-# El usuario presiona el botón "Guardar".
-# El sistema mostrara un mensaje en la pantalla de “¿Desea guardar los cambios en esta apuesta?”.
-# El usuario presiona el botón “Sí”.
-# El sistema guarda los cambios de la apuesta. El caso de uso termina.
+**1.2. Condición final de éxito:**  
+>  El usuario modifica alguna apuesta realizada.
+ 
+**1.3. Condición final de fallo:**  
+> El usuario no puede modificar sus apuestas.
+  
+**1.4. Actor primario:**  
+> Usuario.
 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-2.2 El partido ya comenzó.<br>
-  2.2.1 El sistema muestra en la pantalla un mensaje de “Este partido ya ha iniciado, no se puede modificar la apuesta”. El caso de uso termina.<br>
-2.4 El usuario no selecciona ningún logro.<br>
-  2.4.1 El sistema muestra en la pantalla un mensaje de “No ha seleccionado ningún logro para esta apuesta, debe seleccionar al menos un logro”. Se regresa al paso 3.<br>
-2.6 El usuario selecciona el botón “Cancelar”. Se regresa al paso 1.<br>
-  2.6.1 El usuario selecciona el botón "No". Se regresa al paso 3. <br> 
+**1.5. Disparador:**  
+> Presionar botón "Gestionar apuestas".
 
-|-
-|-
-!colspan="2"|Sub-variaciones
-|-
-|colspan="2"|
+#### 2. Escenario principal de éxito
+* >2.1. El usuario presiona botón gestionar apuestas.
+* >2.2. El sistema muestra la ventana de apuestas vigentes.
+* >2.3. El usuario selecciona el tipo de apuesta.
+* >2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
+* >2.5. El usuario selecciona un nuevo valor para la apuesta y presiona el botón aceptar.
+* >2.6. El sistema valida que la información tenga el formato correcto.
+* >El CU termina.
 
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: Alta
-#Fecha: 24/04/2018
-|}
+#### 3. Extensiones
+* >3.1. El usuario intenta modificar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
 
+#### 4. Sub-variaciones
+* >4.1. Eliminar apuesta.
+***
 
+### Caso de Uso: Eliminar apuesta.
+### Código: CU_M8_04
+#### 1. Información Característica 
+**1.1. Pre-condiciones:**  
+* > 1.1.1. El usuario se debe encontrar en el caso de uso Gestionar apuestas.
+**1.2. Condición final de éxito:**  
+>  El usuario elimina una apuesta.
+ 
+**1.3. Condición final de fallo:**  
+> El usuario no puede eliminar la apuesta seleccionada.
+  
+**1.4. Actor primario:**  
+> Usuario.
 
-==='''CU_M7_04: Eliminar Apuesta'''===
-{| 
-!Caso de uso
-|Eliminar Apuesta
-|- 
-!Código
-|CU_M8_04
-|- 
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-#El usuario deberá estar registrado en la app.
-#El usuario deberá estar dentro de la app.
-#El usuario deberá tener al menos una apuesta registrada en la app.
-#El partido del cual se hizo la apuesta no debe haber comenzado.
+**1.5. Disparador:**  
+> Presionar botón "Gestionar Apuestas".
 
-|-
-!Condición Final del Éxito
-|Usuario elimina un apuesta.
-|-
-!Condición Final de Fallo
-|No se realiza la operación de eliminar apuesta.
-|-
-!Actor Primario
-|Usuario .
-|-
-!Disparador
-|El usuario presiona el botón "Eliminar" en la apuesta creada que desea eliminar.
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-# El usuario presiona el botón "Eliminar" en la apuesta creada que desea eliminar.
-# El sistema valida que el partido no haya comenzado.
-# El sistema mostrara un mensaje en la pantalla de “¿está seguro que desea eliminar esta apuesta?”.
-# El usuario presiona el botón “aceptar”.
-# El sistema elimina la apuesta. El caso de uso termina.
+#### 2. Escenario principal de éxito
+* >2.1. El usuario presiona botón Gestionar apuestas.
+* >2.2. El sistema muestra la ventana de apuestas vigentes.
+* >2.3. El usuario selecciona el tipo de apuesta.
+* >2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
+* >2.5. El usuario selecciona una apuesta y presiona el botón eliminar.
+* >2.6. El sistema elimina la apuesta seleccionada y muestra la ventana de apuestas vigentes actualizada. 
+* >El CU termina.
 
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-2. El usuario presiona el botón "Cancelar", el caso de uso termina. <br>
-   2.1	El sistema muestra en la pantalla un mensaje de error “Este partido ya está en curso, no puede eliminar”. El caso de uso termina. <br>
-4.1	El usuario selecciona el botón “cancelar”. El caso de uso termina.  
-
-|-
-|-
-!colspan="2"|Sub-variaciones
-|-
-|colspan="2"|
-# CU_M7_02
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: Alta
-#Fecha: 24/04/2018
-|}
-
-
+#### 3. Extensiones
+* >3.1. El usuario intenta modificar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
+***
