@@ -87,7 +87,6 @@ Código: CU_M8_02
 
 >El CU termina.
 
-
 Caso de Uso: Gestionar apuestas.
 
 Código: CU_M8_03
@@ -132,8 +131,6 @@ Código: CU_M8_03
 
  2.6. El sistema valida que la información tenga el formato correcto.
 
->El CU termina.
-
 3. Extensiones
 
  3.1. El usuario intenta modificar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
@@ -142,6 +139,7 @@ Código: CU_M8_03
 
  4.1. Eliminar apuesta.
 
+>El CU termina.
 
 Caso de Uso: Eliminar apuesta.
 
@@ -183,8 +181,8 @@ Código: CU_M8_04
 
  2.6. El sistema elimina la apuesta seleccionada y muestra la ventana de apuestas vigentes actualizada. 
 
-> El CU termina.
-
 3. Extensiones
 
  3.1. El usuario intenta modificar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
+
+> El CU termina.
