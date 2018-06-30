@@ -143,32 +143,48 @@ Código: CU_M8_03
  4.1. Eliminar apuesta.
 
 
-### Caso de Uso: Eliminar apuesta.
-### Código: CU_M8_04
-#### 1. Información Característica 
-**1.1. Pre-condiciones:**  
-* > 1.1.1. El usuario se debe encontrar en el caso de uso Gestionar apuestas.
-**1.2. Condición final de éxito:**  
->  El usuario elimina una apuesta.
+Caso de Uso: Eliminar apuesta.
+
+Código: CU_M8_04
+
+1. Información Característica 
+
+1.1. Pre-condiciones:
+
+ 1.1.1. El usuario se debe encontrar en el caso de uso Gestionar apuestas.
+
+ 1.2. Condición final de éxito:
  
-**1.3. Condición final de fallo:**  
-> El usuario no puede eliminar la apuesta seleccionada.
+ El usuario elimina una apuesta.
+ 
+1.3. Condición final de fallo:  
+
+ El usuario no puede eliminar la apuesta seleccionada.
   
-**1.4. Actor primario:**  
-> Usuario.
+1.4. Actor primario: 
 
-**1.5. Disparador:**  
-> Presionar botón "Gestionar Apuestas".
+ Usuario.
 
-#### 2. Escenario principal de éxito
-* >2.1. El usuario presiona botón Gestionar apuestas.
-* >2.2. El sistema muestra la ventana de apuestas vigentes.
-* >2.3. El usuario selecciona el tipo de apuesta.
-* >2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
-* >2.5. El usuario selecciona una apuesta y presiona el botón eliminar.
-* >2.6. El sistema elimina la apuesta seleccionada y muestra la ventana de apuestas vigentes actualizada. 
-* >El CU termina.
+1.5. Disparador:
+ 
+ Presionar botón "Gestionar Apuestas".
 
-#### 3. Extensiones
-* >3.1. El usuario intenta modificar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
-***
+2. Escenario principal de éxito
+
+ 2.1. El usuario presiona botón Gestionar apuestas.
+
+ 2.2. El sistema muestra la ventana de apuestas vigentes.
+
+ 2.3. El usuario selecciona el tipo de apuesta.
+
+ 2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
+
+ 2.5. El usuario selecciona una apuesta y presiona el botón eliminar.
+
+ 2.6. El sistema elimina la apuesta seleccionada y muestra la ventana de apuestas vigentes actualizada. 
+
+> El CU termina.
+
+3. Extensiones
+
+ 3.1. El usuario intenta modificar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
