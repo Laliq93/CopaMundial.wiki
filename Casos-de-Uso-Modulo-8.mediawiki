@@ -3,25 +3,25 @@ Caso de Uso: Realizar apuesta
 Código: CU_M8_01
 1. Información Característica 
 
-1.1. Pre-condiciones:
+1.1. Pre-condiciones
 
 1.1.1. El usuario debe haber ingresado al sistema
 
 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
 
-1.2. Condición final de éxito: 
+1.2. Condición final de éxito
 
 El usuario registra su apuesta.
  
-1.3. Condición final de fallo: 
+1.3. Condición final de fallo
 
 El usuario no puede realizar la apuesta.
   
-1.4. Actor primario:
+1.4. Actor primario
 
 Usuario.
 
-1.5. Disparador:
+1.5. Disparador
 
 Presionar botón "Apuestas".
 
@@ -42,11 +42,11 @@ del tipo de apuesta(apuesta de numero, equipos, jugadores o, verdadero o falso r
 
 2.6.  El sistema valida que la información introducida cumpla con el formato pertinente.
 
->El CU termina.
-
 3. Extensiones
 
->3.1. El usuario intenta realizar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
+3.1. El usuario intenta realizar una apuesta de un partido que ya comenzó(se muestra un mensaje de error y se retorna al paso 2.5)
+
+>El CU termina.
 
 ### Caso de Uso:  Visualizar apuestas finalizadas
 ### Código: CU_M8_02
