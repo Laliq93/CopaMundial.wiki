@@ -49,13 +49,13 @@ Código: CU_M8_01
 
 >El CU termina.
 
-### Caso de Uso:  Visualizar apuestas finalizadas
-### Código: CU_M8_02
-#### 1. Información Característica 
-**1.1. Pre-condiciones:**  
-* > 1.1.1. El usuario debe haber ingresado al sistema
-* > 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
-* > 1.1.3. El usuario debe presionar el botón " Ver mis apuestas"
+Caso de Uso:  Visualizar apuestas finalizadas
+Código: CU_M8_02
+1. Información Característica 
+1.1. Pre-condiciones:**  
+1.1.1. El usuario debe haber ingresado al sistema
+1.1.2. EL usuario se debe encontrar en la pagina de apuestas
+1.1.3. El usuario debe presionar el botón " Ver mis apuestas"
 **1.2. Condición final de éxito:**  
 >  El usuario visualiza las apuestas.
  
