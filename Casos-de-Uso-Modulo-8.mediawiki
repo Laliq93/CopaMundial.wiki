@@ -1,7 +1,7 @@
 Modulo 8: Apuestas.   
-### Caso de Uso: Realizar apuesta
-### Código: CU_M8_01
-#### 1. Información Característica 
+# Caso de Uso: Realizar apuesta
+# Código: CU_M8_01
+## 1. Información Característica 
 
 **1.1. Pre-condiciones:**  
 * > 1.1.1. El usuario debe haber ingresado al sistema
