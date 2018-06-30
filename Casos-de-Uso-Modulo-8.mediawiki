@@ -38,7 +38,8 @@ Código: CU_M8_01
  2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
 
  2.5. El usuario selecciona un numero, equipo, jugador o si considera que el logro sucederá o no (si o no), dependiendo 
-del tipo de apuesta(apuesta de numero, equipos, jugadores o, verdadero o falso respectivamente), luego, presiona el botón aceptar.
+ del tipo de apuesta(apuesta de numero, equipos, jugadores o, verdadero o falso respectivamente), luego, presiona el botón 
+ aceptar.
 
  2.6.  El sistema valida que la información introducida cumpla con el formato pertinente.
 
