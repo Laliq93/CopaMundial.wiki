@@ -5,42 +5,42 @@ Código: CU_M8_01
 
 1.1. Pre-condiciones:
 
-> 1.1.1. El usuario debe haber ingresado al sistema
+1.1.1. El usuario debe haber ingresado al sistema
 
-> 1.1.2. EL usuario se debe encontrar en la pagina de apuestas
+1.1.2. EL usuario se debe encontrar en la pagina de apuestas
 
 1.2. Condición final de éxito: 
 
-> El usuario registra su apuesta.
+El usuario registra su apuesta.
  
 1.3. Condición final de fallo: 
 
-> El usuario no puede realizar la apuesta.
+El usuario no puede realizar la apuesta.
   
 1.4. Actor primario:
 
-> Usuario.
+Usuario.
 
 1.5. Disparador:
 
-> Presionar botón "Apuestas".
+Presionar botón "Apuestas".
 
-> Presionar botón "Realizar Apuestas".
+Presionar botón "Realizar Apuestas".
 
 2. Escenario principal de éxito
 
->2.1. El usuario presiona botón Apuestas.
+2.1. El usuario presiona botón Apuestas.
 
->2.2. El sistema muestra la ventana de apuestas, la cual contiene una tabla con todos los logros disponibles.
+2.2. El sistema muestra la ventana de apuestas, la cual contiene una tabla con todos los logros disponibles.
 
->2.3. El usuario selecciona el tipo de apuesta.
+2.3. El usuario selecciona el tipo de apuesta.
 
->2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
+2.4. El sistema muestra la lista de apuestas correspondientes al tipo de apuesta seleccionado.
 
->2.5. El usuario selecciona un numero, equipo, jugador o si considera que el logro sucederá o no (si o no), dependiendo 
+2.5. El usuario selecciona un numero, equipo, jugador o si considera que el logro sucederá o no (si o no), dependiendo 
 del tipo de apuesta(apuesta de numero, equipos, jugadores o, verdadero o falso respectivamente), luego, presiona el botón aceptar.
 
->2.4.  El sistema valida que la información introducida cumpla con el formato pertinente.
+2.6.  El sistema valida que la información introducida cumpla con el formato pertinente.
 
 >El CU termina.
 
