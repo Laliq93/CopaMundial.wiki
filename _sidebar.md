@@ -35,6 +35,8 @@
    + [Alcance]
    + [Usuarios interesados]
 
+* [Representación Arquitectónica](https://github.com/Laliq93/CopaMundial/wiki/Representaci%C3%B3n-Arquitectonica)
+
 * [Referencias]
  
 * Framework conceptual:
