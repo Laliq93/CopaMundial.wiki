@@ -32,12 +32,9 @@
 
 * [Introducción](https://github.com/Laliq93/CopaMundial/wiki/Introducci%C3%B3n)
    * [Propósito](https://github.com/Laliq93/CopaMundial/wiki/Introducci%C3%B3n#prop%C3%B3sito)
-   + [Alcance]
-   + [Usuarios interesados]
-
 * [Representación Arquitectónica](https://github.com/Laliq93/CopaMundial/wiki/Representaci%C3%B3n-Arquitectonica)
-
 * [Metas de la Arquitectura y Restricciones](https://github.com/Laliq93/CopaMundial/wiki/Metas-de-la-Arquitectura-y-Restricciones)
+* [Vista de Implementación](https://github.com/Laliq93/CopaMundial/wiki/Vista-de-Implementaci%C3%B3n.)
 
 * [Referencias]
  
