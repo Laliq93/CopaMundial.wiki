@@ -30,8 +30,8 @@
 
 ## Documento DAS
 
-* Introduccion:
-   + [Proposito]
+* [Introducción](https://github.com/Laliq93/CopaMundial/wiki/Introducci%C3%B3n)
+   * [Propósito](https://github.com/Laliq93/CopaMundial/wiki/Introducci%C3%B3n#prop%C3%B3sito)
    + [Alcance]
    + [Usuarios interesados]
 
