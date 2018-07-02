@@ -35,7 +35,7 @@
 * [Representación Arquitectónica](https://github.com/Laliq93/CopaMundial/wiki/Representaci%C3%B3n-Arquitectonica)
 * [Metas de la Arquitectura y Restricciones](https://github.com/Laliq93/CopaMundial/wiki/Metas-de-la-Arquitectura-y-Restricciones)
 * [Vista de Implementación](https://github.com/Laliq93/CopaMundial/wiki/Vista-de-Implementaci%C3%B3n.)
-
+* [Calidad]((https://github.com/Laliq93/CopaMundial/wiki/Calidad)
 * [Referencias]
  
 * Framework conceptual:
