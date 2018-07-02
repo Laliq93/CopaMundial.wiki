@@ -37,6 +37,9 @@
 * [Vista de Implementación](https://github.com/Laliq93/CopaMundial/wiki/Vista-de-Implementaci%C3%B3n.)
 * [Calidad](https://github.com/Laliq93/CopaMundial/wiki/Calidad)
 * [Diagrama ER](https://github.com/Laliq93/CopaMundial/wiki/Diagrama-ER)
+* [Diagrama de Clases](https://github.com/Laliq93/CopaMundial/wiki/Diagrama-de-Clases.)
+* [Diagramas de Secuencia](https://github.com/Laliq93/CopaMundial/wiki/Diagramas-de-Secuencia)
+* [Diagramas de casos de uso](https://github.com/Laliq93/CopaMundial/wiki/Diagramas-de-Casos-de-Uso.)
 * [Referencias]
  
 * Framework conceptual:
