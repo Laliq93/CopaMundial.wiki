@@ -36,6 +36,7 @@
 * [Metas de la Arquitectura y Restricciones](https://github.com/Laliq93/CopaMundial/wiki/Metas-de-la-Arquitectura-y-Restricciones)
 * [Vista de Implementación](https://github.com/Laliq93/CopaMundial/wiki/Vista-de-Implementaci%C3%B3n.)
 * [Calidad](https://github.com/Laliq93/CopaMundial/wiki/Calidad)
+* [Diagrama ER](https://github.com/Laliq93/CopaMundial/wiki/Diagrama-ER)
 * [Referencias]
  
 * Framework conceptual:
