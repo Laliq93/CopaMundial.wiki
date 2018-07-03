@@ -47,5 +47,5 @@
    + [Usos de las descripciones de la arquitectura]
 
 * Anexos:
-   + [Diagrama de Modelo]
+   + [Diagrama de Modelo](https://github.com/Laliq93/CopaMundial/wiki/Diagrama-de-modelo)
    + [Diagrama de Despliegue]
